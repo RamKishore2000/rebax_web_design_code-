@@ -1,0 +1,236 @@
+/* Layout */
+.task-layout {
+  height: 100vh;
+  background: #f9fafb;
+}
+
+.tab-group1{
+  display: flex;
+  border-radius: 30px;
+  padding: 4px;
+  gap: 4px;
+  width: fit-content;
+  margin-bottom: 20px;
+}
+
+.tab-btn1 {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 24px;
+  background: #f5f7f9;
+  cursor: pointer;
+  color: #374151;
+  font-weight: 500;
+  font-size: 13px;
+  white-space: nowrap;
+  transition: all 0.3s;
+}
+
+.tab-btn1.active {
+  background: linear-gradient(270deg, #6f70fa 0%, #9292ff 100%);
+  color: #fff;
+}
+
+/* Sections */
+.task-section {
+  border: 1px solid #e5e7eb;
+  padding: 10px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  font-weight: 500;
+  color: #333;
+  gap: 5px;
+  margin-bottom: 12px;
+}
+
+.badge {
+  background: #eceff7;
+  color: #000;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 2px 6px;
+  border-radius: 6px;
+}
+
+/* Card */
+.task-card {
+  display: flex;
+  width: 100%;
+  height: 146px;
+  border: 1px solid #e5e7eb;
+  border-radius: 20px;
+  overflow: hidden;
+  font-family: sans-serif;
+  margin-bottom: 20px;
+}
+
+.left-strip {
+  width: 48px;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 0;
+}
+
+.left-strip.red {
+  background: #fe6c71;
+}
+
+.left-strip.blue {
+  background: #678dff;
+}
+
+.left-strip.teal {
+  background: #6cbecd;
+}
+
+/* Right content */
+.right-content {
+  width: 90%;
+  padding: 10px 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.name-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.task-name {
+ font-family: Manrope;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 16px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 1%;
+color: #000E4D;
+}
+
+.call-btn {
+  background: #262626;
+  border: none;
+  border-radius: 15px;
+  padding: 6px 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #ebfbfb;
+}
+
+.status-box {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  border-radius: 10px;
+  width: 160px;
+  justify-content: center;
+  padding: 2px;
+}
+
+.status-box.missed {
+  background-color: #ff6b6b1a;
+  color: #fe6c71;
+}
+
+.status-box.green {
+  background-color: #77c8521a;
+  color: #71c04d;
+}
+
+.status-box.yellow {
+  background-color: #e9d6271a;
+  color: #cfba00;
+}
+
+.status-box.sky {
+  background-color: #d8f6ff;
+  color: #00aee5;
+}
+
+.lead-owner {
+ font-family: Poppins;
+font-weight: 400;
+font-style: Regular;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #525252;
+}
+.task-project-name{
+  font-family: Manrope;
+font-weight: 600;
+font-style: SemiBold;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+color: #3D3D3D;
+}
+.divider {
+  height: 1px;
+  background: #e5e7eb;
+  margin: 6px 0;
+}
+
+.bottom-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: #333;
+}
+
+.whatsapp {
+  color: green;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.count-badge-task {
+  display: inline-flex;
+  align-items: center;
+  margin-left: 10px;
+  justify-content: center;
+  background: #ECEFF7;
+  border-radius: 999px; /* perfect pill shape */
+  height: 30px;
+  min-width: 50px;
+  padding: 0px 8px !important;
+}
+
+.count-badge-count {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 18px;
+  color: #2D2C2C;
+  text-align: center;
+ 
+}
+.task-title{
+  font-family: Poppins;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 24px;
+line-height: 18px;
+height: 18px;
+letter-spacing: 0%;
+color: #1E1E2D;
+}

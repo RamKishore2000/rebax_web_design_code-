@@ -1,0 +1,95 @@
+.topnav {
+  height: 72px;
+  position: fixed !important;     /* makes it stick */
+  top: 0 !important;  
+  right: 0; 
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+  left:250px;
+  z-index: 1050;        /* stays above other elements */
+  background: #fff;     /* ensures white background even when scrolling */
+}
+html, body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Search box */
+.search-box {
+  background: transparent !important;
+ border: 1px solid #E2E4E9;
+  border-radius: 12px;
+  padding: 0 8px;
+  height: 46px;
+  width: 350px;
+}
+
+.search-box .search-icon {
+  width: 22px;
+  height: 22px;
+  margin-right: 8px;
+}
+
+.search-input {
+  border: none !important;
+  outline: none !important;
+  background-color: transparent !important; /* ensures no background */
+  box-shadow: none !important;              /* removes Bootstrap glow */
+  flex: 1;
+  font-size: 14px;
+  font-family: "Poppins", sans-serif;
+  color: #333;
+  padding: 0 4px;
+}
+
+.filter-btn {
+ 
+  border: none;
+  border-radius: 8px;
+  background-color: transparent;
+ 
+}
+
+.filter-btn img {
+  width: 36px;
+  height: 36px;
+}
+
+/* Notification button */
+.notif-btn {
+  width: 40px;
+  height: 40px;
+
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.notif-btn img {
+  filter: brightness(0) invert(1); /* makes bell icon white */
+}
+
+/* Profile pill */
+.profile-pill {
+  background: #6f70fa;
+  border-radius: 12px;
+  padding: 6px 6px;
+  color: #fff;
+  font-family: Poppins, sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  width: 180px;
+  height: 48px;
+  cursor: pointer;
+}
+
+.profile-name {
+  white-space: nowrap;
+  font-family: Poppins;
+font-weight: 400;
+font-style: Regular;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #fff;
+}

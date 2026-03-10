@@ -1,0 +1,367 @@
+/* -------------------------
+   Modal overlay & modal
+   unique mu- prefix
+   ------------------------- */
+
+.mu-modal-overlay {
+ position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1400;
+  padding: 24px;
+  box-sizing: border-box;
+  overflow-y: auto; /* allow full page scroll if modal too big */
+}
+
+
+
+.password-toggle-iconss {
+  position: absolute;
+  right: 15px;           /* space from the right edge */
+  top: 50%;              /* vertical center */
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #666;
+  font-size: 18px;
+}
+
+
+
+/* base modal */
+.mu-modal {
+  width: 680px;
+  max-width: calc(100% - 48px);
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 24px 54px rgba(15,23,42,0.18);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  max-height: 90vh; /* limit modal height to viewport */
+}
+
+/* wide modal variant (use for bigger forms) */
+.mu-modal.wide {
+   width: 800px;
+  max-width: calc(100% - 48px);
+  max-height: 90vh; /* keep height constraint same */
+}
+
+/* header */
+.mu-modal-header {
+ display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 20px;
+  border-bottom: 1px solid #eef2f7;
+  flex-shrink: 0; /* header fixed */
+}
+.mu-modal-header h5 { margin:0; font-weight:700; font-size:16px; }
+.mu-modal-close {
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  font-size: 16px;
+  line-height: 1;
+}
+
+/* body */
+.mu-modal-body {
+  padding: 18px 20px;
+  overflow-y: auto;
+  flex: 1;
+  scrollbar-width: thin;
+  scrollbar-color: #d1d5db #f9fafb;
+}
+.mu-label { display:block; font-size:13px; color:#111827; margin-bottom:6px; font-weight:600; }
+.mu-muted-label { display:block; font-size:13px; color:#6b7280; margin-bottom:8px; }
+.mu-modal-select { width:100%; }
+
+
+
+
+
+.mu-floating-add {
+  position: fixed;
+  right: 36px;
+  bottom: 36px;
+  z-index: 1200;
+}
+
+
+.mu-list-item {
+  border-radius: 12px;
+  border: 1px solid #eceff3;
+  background: #fff;
+  padding: 0;
+  transition: box-shadow 0.2s ease;
+}
+
+.mu-list-item:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+.mu-list-item .card-body {
+  padding: 16px 20px;
+}
+
+
+
+/* Role pill */
+.mu-role-pill {
+  margin-left: 12px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  display: inline-block;
+}
+
+/* Role colors */
+
+.mu-role-marketing {
+    /* background: #FACC15; */
+    color: #FACC15;
+    border: 1px solid #fed7aa;
+    background-color: rgba(250, 204, 21, 0.1);
+}
+
+
+
+
+
+.mu-role-dashboard {
+    /* background: #f3f0ff; */
+    color: #6C5DD3;
+    border: 1px solid #e9d5ff;
+    background-color: rgba(108, 93, 211, 0.1);
+}
+.mu-role-accounts {
+    /* background: #fff1f2; */
+    color: #FF754C;
+    border: 1px solid #fecaca;
+    background-color: rgba(255, 117, 76, 0.1);
+}
+.mu-manage-btn {
+  border-radius: 8px;
+  font-size: 13px;
+  padding: 6px 12px;
+}
+
+.mu-add-user-btn {
+  position: fixed;
+  right: 40px;
+  bottom: 40px;
+  z-index: 1100;
+  border-radius: 999px;
+  background: #0f172a;
+  color: #fff;
+  padding: 10px 15px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+.mu-add-user-btn img {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+}
+
+
+
+/* form inputs */
+.mu-input { margin-bottom: 8px; }
+
+/* actions */
+.mu-modal-actions {
+display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  padding: 16px 20px;
+  border-top: 1px solid #eef2f7;
+  flex-shrink: 0; /* footer fixed */
+}
+.mu-modal-actions.space-between { justify-content: space-between; }
+
+/* primary apply button and reset */
+/* .mu-btn-apply { min-width:140px; }
+.mu-btn-reset { min-width:140px; } */
+
+.mu-btn-reset,
+.mu-btn-apply {
+  flex: 1;                 /* share space equally */
+  min-width: 140px;       /* keep minimum */
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-weight: 600;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+}
+
+/* Reset outline style */
+.mu-btn-reset {
+  background: transparent;
+  border: 1px solid #cfdcff;
+  color: #5b6cf9;
+}
+
+/* Apply filled style */
+.mu-btn-apply {
+  background: #5b6cf9;
+  border: none;
+  color: #fff;
+}
+
+
+            .mu-back-btn{
+       height: 37px;
+    font-size: 35px;
+    margin-bottom: 30px;
+    margin-right: -11px;
+
+}
+
+
+.mu-user-email{
+    font-size: 12px;
+    font-weight: 500;
+    color: #8C8C8C;
+}
+
+.mu-user-name{
+ font-size: 14px;
+    font-weight: 500;
+    color: #000000;
+
+}
+
+/* access type cards (radio style) */
+.mu-access-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 8px;
+}
+.mu-access-card {
+  border: 1px solid #e9eef3;
+  border-radius: 8px;
+  padding: 12px;
+  display:flex;
+  align-items:center;
+  gap:10px;
+  cursor:pointer;
+  font-weight:600;
+  color:#111827;
+  background: #fff;
+}
+
+
+
+.mu-access-card input { accent-color: #6366f1; } /* modern browsers */
+.mu-access-card span { font-weight:600; }
+.mu-access-active {
+  border-color: rgba(99,102,241,0.25);
+  background: rgba(99,102,241,0.03);
+  box-shadow: 0 4px 14px rgba(99,102,241,0.06);
+}
+
+/* permission text */
+.mu-permission-text { font-size:13px; color:#2563eb; }
+
+/* main Add User button in header */
+.mu-main-add-btn {
+  background: #0f172a;
+  color: #fff;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border: none;
+  font-size: 14px;
+  font-weight: 600;
+  box-shadow: 0px 6px 18px rgba(15,23,42,0.12);
+  cursor: pointer;
+}
+
+.mu-confirm-modal {
+  width: 420px;
+  max-width: calc(100% - 48px);
+  background: #fff;
+  border-radius: 12px;
+  padding: 22px;
+  box-shadow: 0 24px 54px rgba(15,23,42,0.18);
+  text-align: center;
+}
+
+.mu-confirm-icon {
+  width: 48px; height: 48px;
+  border-radius: 999px;
+  background: rgba(250,204,21,0.15); /* yellow 10% */
+  display: inline-grid;
+  place-items: center;
+  margin: 0 auto 12px;
+  color: #FACC15;
+  font-weight: 700;
+}
+
+.mu-confirm-title { margin: 0 0 8px; font-weight: 700; font-size: 18px; }
+.mu-confirm-body { color: #6b7280; margin-bottom: 16px; font-size: 14px; }
+
+/* confirm actions alignment */
+.mu-confirm-actions { display:flex; gap:12px; justify-content:center; }
+.mu-confirm-cancel { min-width: 120px; border-radius: 8px; }
+.mu-confirm-delete { min-width: 120px; border-radius: 8px; background: #ffe6e6; color: #b91c1c; border: 1px solid rgba(239,68,68,0.12); }
+
+@media (max-width: 599px) {
+  .mu-confirm-modal { width: calc(100% - 48px); padding: 16px; }
+  .mu-floating-add { right: 16px; bottom: 16px; }
+}
+
+@media (max-width: 768px) {
+  .mu-modal,
+  .mu-modal.wide {
+    width: 100%;
+    max-width: calc(100% - 32px);
+    max-height: 92vh;
+  }
+
+  .mu-modal-body {
+    padding: 16px;
+  }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.mu-main-add-btn .mu-icon-sm.invert { filter: invert(1) brightness(3); }
+
+/* delete button styling in modal */
+.mu-btn-delete {
+  border-radius: 8px;
+  color: #ef4444;
+  border: 1px solid rgba(239,68,68,0.14);
+  background: transparent;
+  min-width: 120px;
+}
+
+/* small tweaks */
+.mu-modal .form-control { border-radius: 8px; }
+.mu-modal .form-select { border-radius: 8px; }
+
+/* ensure body behind the modal doesn't show pointer events */
+.mu-modal-overlay { pointer-events: auto; }

@@ -1,0 +1,65 @@
+/* Custom Add Lead Modal Styles */
+.custom-addlead-modal {
+  max-width: 863px !important;
+  width: 863px !important;
+  margin: 0 auto !important;
+  padding: 0% !important;
+}
+
+.custom-addlead-modal .modal-content {
+  border-radius: 12px;
+  height: 85vh;
+  overflow-y: auto; /* only vertical scroll */
+  overflow-x: hidden;
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE and Edge */
+}
+
+/* Hide scrollbar for Chrome, Safari, and Edge */
+.custom-addlead-modal .modal-content::-webkit-scrollbar {
+  display: none;
+}
+
+/* Body and Header adjustments */
+.custom-addlead-modal .modal-body {
+  padding: 0% !important;
+}
+
+.custom-addlead-modal .modal-header {
+  padding: 0% !important;
+  border-bottom: 1px solid #eee;
+}
+
+.custom-addlead-modal .modal-footer {
+  padding: 16px 20px;
+  border-top: 1px solid #eee;
+}
+
+/* Input and Select Fields */
+.custom-addlead-modal .addlead-input {
+  width: 100% !important;
+  height: 48px;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 15px;
+}
+
+.custom-addlead-modal .form-group {
+  margin-bottom: 16px;
+}
+
+.addlead-input:focus {
+  outline: none !important;
+  box-shadow: none !important;
+  border-color: #ddd !important;
+}
+.feedback-label{
+  font-family: Poppins;
+font-weight: 500;
+font-style: Medium;
+font-size: 20px;
+line-height: 12px;
+letter-spacing: -0.4px;
+color: #171717;
+
+}

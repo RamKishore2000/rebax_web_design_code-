@@ -1,0 +1,1356 @@
+.main-content {
+  flex-grow: 1;
+  background: #fafafa;
+  min-height: 100vh;
+}
+.dashboard {
+  padding: 2rem;
+}
+.dashboard-text{
+  font-family: Poppins;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 24px;
+line-height: 18px;
+letter-spacing: 0%;
+color:  #1E1E2D;
+;
+
+}
+
+.stat-card {
+  border-radius: 20px;
+  border: 1px solid #ECECEC;
+  background: #fff;
+  height: 131px; /* fixed height */
+  display: flex;
+}
+
+.stat-card .card-body {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.lead-label {
+  font-family: Poppins, sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 100%;
+  color: #4D4D4D;
+}
+
+.stat-card h3 {
+  font-size: 32px;
+  font-weight: 700;
+  margin: 6px 0;
+  color: #1E1E2D;
+}
+
+.stat-card small {
+  font-size: 12px;
+  color: #777;
+}
+.stats-value{
+  font-family: Poppins;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 32px;
+line-height: 100%;
+letter-spacing: 0%;
+vertical-align: middle;
+color: #2C2C2C;
+}
+.stats-small{
+  font-family: Poppins;
+font-weight: 400;
+font-style: Regular;
+font-size: 12px;
+line-height: 100%;
+letter-spacing: 0%;
+vertical-align: middle;
+color: #7B7B7B;
+}
+
+
+.tabs-container {
+  width: 400px;
+  height: 45px;
+  background: #F6F8FA;
+  border: 1px solid #EFEFEF;
+  border-radius: 32px;
+  padding: 4px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Base tab button */
+.tabs-container .tab-btn {
+  flex: 1;
+  height: 37px;
+  border: none;
+  border-radius: 25px;
+  background: transparent;
+  padding: 8px 10px;
+  font-family: Poppins, sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #7A7A7A;
+  cursor: pointer;
+}
+
+/* Active tab */
+.tabs-container .tab-btn.active {
+  background: #1E1E2D;
+  color: #FFFFFF;
+}
+.export-btn{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100px;
+height: 40px;
+gap: 8px;
+opacity: 1;
+border-radius: 10px;
+border-width: 1px;
+padding: 8px;
+border: 1px solid #444545;
+background: #fff;
+
+}
+.export-text{
+  font-family: Poppins;
+font-weight: 400;
+font-style: Regular;
+font-size: 15px;
+color: #444545;
+line-height: 100%;
+letter-spacing: 0%;
+vertical-align: middle;
+
+}
+/* Modal */
+.custom-modal {
+  border-radius: 16px;
+  padding: 10px;
+}
+
+.modal-title {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.btn-close {
+  margin-left: auto;
+}
+
+/* Date Inputs */
+.date-input-wrapper {
+  position: relative;
+}
+
+.datepicker-input {
+  width: 100%;
+  padding-right: 40px; /* leave space for calendar icon */
+  height: 48px;
+  border-radius: 10px;
+}
+
+.calendar-icon {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  width: 18px;
+}
+
+/* Buttons */
+.clear-btn {
+  border: 1px solid #6c63ff;
+  background: #fff;
+  color: #6c63ff;
+  border-radius: 10px;
+  padding: 8px 20px;
+}
+
+.apply-btn {
+  background: #6c63ff;
+  color: #fff;
+  border-radius: 10px;
+  padding: 8px 20px;
+}
+/* Overlay background */
+.custom-scroll-picker-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+}
+
+/* Picker box */
+.custom-scroll-picker {
+  background: #fff;
+  border-radius: 16px;
+  padding: 20px 16px;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.1);
+  min-width: 280px;
+  text-align: center;
+}
+
+/* Scroll columns */
+.picker-columns {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.picker-columns select {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  border: none;
+  outline: none;
+  font-family: Poppins, sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  height: 120px;
+  overflow-y: auto;
+  text-align: center;
+  background: transparent;
+  scrollbar-width: none; /* hide scrollbar firefox */
+}
+
+.picker-columns select::-webkit-scrollbar {
+  display: none; /* hide scrollbar chrome */
+}
+
+/* Highlight selected option */
+.picker-columns option {
+  padding: 6px 0;
+  color: #999;
+}
+
+.picker-columns select option:checked {
+  color: #fff;
+  background: #6c63ff;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+/* Cancel / Save actions */
+.picker-actions {
+  display: flex;
+  justify-content: space-around;
+}
+
+.picker-actions button {
+  border: none;
+  background: transparent;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.picker-actions button:first-child {
+  color: #6c63ff;
+}
+
+.picker-actions button:last-child {
+  color: #6c63ff;
+  font-weight: 600;
+}
+
+
+/* --- existing styles remain unchanged --- */
+
+/* Overlay */
+.custom-scroll-picker-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+}
+
+/* Picker box */
+.custom-scroll-picker {
+  background: #fff;
+  border-radius: 16px;
+  padding: 20px 16px;
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.1);
+  min-width: 280px;
+  text-align: center;
+}
+
+/* Columns */
+.picker-columns {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  position: relative;
+  margin-bottom: 20px;
+  height: 140px;
+  overflow: hidden;
+}
+
+/* Highlight bar */
+.picker-highlight {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 40px;
+  background: #6c63ff;
+  border-radius: 8px;
+  transform: translateY(-50%);
+  pointer-events: none;
+  opacity: 0.15;
+  z-index: 1;
+}
+
+/* Scrollable list */
+.scroll-column {
+  flex: 1;
+  overflow-y: scroll;
+  scroll-snap-type: y mandatory;
+  text-align: center;
+  font-family: Poppins, sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  color: #999;
+}
+
+.scroll-column div {
+  height: 40px;
+  line-height: 40px;
+  scroll-snap-align: center;
+}
+
+/* Active row */
+.scroll-column div.active {
+  background: #6c63ff;
+  color: #fff;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+/* Actions */
+.picker-actions {
+  display: flex;
+  justify-content: space-around;
+}
+
+.picker-actions button {
+  border: none;
+  background: transparent;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  color: #6c63ff;
+}
+.picker-actions button:last-child {
+  font-weight: 600;
+}
+/* Custom modal size */
+.custom-filter-modal2 {
+  max-width: 752px !important;
+}
+
+.custom-filter-modal2 .modal-content {
+  width: 752px;
+  
+  border-radius: 16px;
+ 
+}
+.btn-custom-close {
+  background: none;
+  border: none;
+  padding: 0;
+  margin-left: auto; /* push it to the right */
+  cursor: pointer;
+}
+
+.btn-custom-close img {
+  width: 24px;
+  height: 24px;
+}
+
+
+/* Inputs */
+.custom-filter-modal2 .form-control {
+  width: 342px !important;
+  height: 50px !important;
+  border: 1px solid #E2E4E9;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+/* Buttons */
+.btn-clear2 {
+  border: 1px solid #6c5ce7 !important;
+  color: #6c5ce7 !important;
+  background: transparent !important;
+  width: 160px;
+  height: 50px;
+  border-radius: 12px;
+  font-weight: 500;
+}
+
+.btn-apply2 {
+  background: #6c5ce7 !important;
+  border: none !important;
+  width: 160px;
+  height: 50px;
+  border-radius: 12px;
+  font-weight: 500;
+  color: #fff;
+}
+
+/* Revenue & Invoices Overview Section */
+.overview-card {
+  background: #fff;
+  border-radius: 16px;
+  border: 1px solid #ECECEC;
+  padding: 24px;
+  height: 100%;
+}
+
+/* Revenue Card */
+.revenue-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.overview-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.overview-label {
+  font-family: Poppins, sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  color: #4D4D4D;
+}
+
+.revenue-percent {
+  font-family: Poppins, sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  color: #10B981;
+}
+
+.revenue-amount {
+  font-family: Poppins, sans-serif;
+  font-weight: 700;
+  font-size: 36px;
+  color: #1E1E2D;
+  line-height: 1.2;
+}
+
+.revenue-subtitle {
+  font-family: Poppins, sans-serif;
+  font-weight: 400;
+  font-size: 13px;
+  color: #7B7B7B;
+}
+
+/* Invoices Card */
+.invoices-card {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.invoices-title {
+  font-family: Poppins, sans-serif;
+  font-weight: 600;
+  font-size: 18px;
+  color: #1E1E2D;
+  margin: 0;
+}
+
+.invoice-stats-row {
+  display: flex;
+  gap: 20px;
+}
+
+.invoice-stat-box {
+  flex: 1;
+  background: #F8F9FB;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+}
+
+.invoice-stat-value {
+  font-family: Poppins, sans-serif;
+  font-weight: 700;
+  font-size: 32px;
+  color: #1E1E2D;
+  margin-bottom: 8px;
+}
+
+.invoice-stat-label {
+  font-family: Poppins, sans-serif;
+  font-weight: 400;
+  font-size: 13px;
+  color: #4D4D4D;
+}
+
+/* Fulfillment Progress */
+.fulfillment-section2 {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.fulfillment-header2 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.fulfillment-label2 {
+  font-family: Poppins, sans-serif;
+  font-weight: 500;
+  font-size: 13px;
+  color: #4D4D4D;
+}
+
+.fulfillment-percentage2 {
+  font-family: Poppins, sans-serif;
+  font-weight: 600;
+  font-size: 13px;
+  color: #10B981;
+}
+
+.progress-bar-container2 {
+  width: 100%;
+  height: 8px;
+  background: #E5E7EB;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-bar-fill2 {
+  height: 100%;
+  background: linear-gradient(90deg, #3B82F6 0%, #60A5FA 100%);
+  border-radius: 10px;
+  transition: width 0.3s ease;
+}
+
+/* Agents & Agencies Row */
+.agents-agencies-row {
+  display: flex;
+  gap: 20px;
+}
+
+.agent-box-small {
+  flex: 0.2;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.agent-box-title {
+  font-family: Poppins, sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  color: #1E1E2D;
+  margin: 0 0 8px 0;
+}
+
+.agent-detail-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: Poppins, sans-serif;
+  font-size: 13px;
+}
+
+.agent-detail-row span:first-child {
+  color: #7B7B7B;
+  font-weight: 400;
+}
+
+.agent-value {
+  color: #1E1E2D;
+  font-weight: 600;
+}
+
+.ratio-bar {
+  height: 6px;
+  border-radius: 10px;
+  margin-top: 8px;
+  transition: width 0.3s ease;
+}
+
+.purple-bar {
+  background: #7C4DFF;
+}
+
+.green-bar {
+  background: #4CAF50;
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+  .agents-agencies-row {
+    flex-direction: column;
+  }
+}
+
+/* Popular Lists Section */
+.popular-lists-section {
+  background: #fff;
+  border-radius: 16px;
+  border: 1px solid #ECECEC;
+  padding: 24px;
+  margin-bottom: 30px;
+  overflow: auto;
+}
+
+.popular-lists-title {
+  font-family: Poppins, sans-serif;
+  font-weight: 600;
+  font-size: 18px;
+  color: #1E1E2D;
+  margin-bottom: 20px;
+}
+
+.popular-list-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px;
+  border-radius: 12px;
+  border: 1px solid #F1F1F1;
+  margin-bottom: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.popular-list-item:hover {
+  background: #F9FAFB;
+  border-color: #E5E7EB;
+}
+
+.popular-icon-wrapper {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background: #EEF2FF;
+}
+
+.purple-icon {
+  background: #EEF2FF;
+}
+
+.blue-icon {
+  background: #EFF6FF;
+}
+
+.popular-icon {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  filter: brightness(0) saturate(100%) invert(42%) sepia(93%) saturate(5483%) hue-rotate(237deg) brightness(101%) contrast(101%);
+}
+
+.popular-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.popular-name {
+  font-family: Poppins, sans-serif;
+  font-weight: 500;
+  font-size: 15px;
+  color: #1E1E2D;
+}
+
+.popular-count {
+  font-family: Poppins, sans-serif;
+  font-weight: 400;
+  font-size: 13px;
+  color: #7B7B7B;
+}
+
+.popular-arrow {
+  font-size: 24px;
+  color: #9CA3AF;
+  font-weight: 300;
+}
+
+.download-full-report-btn {
+  width: auto;
+  padding: 0 32px;
+  height: 50px;
+  background: linear-gradient(135deg, #6366F1 0%, #8B5CF6 100%);
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  font-family: Poppins, sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  margin-top: 20px;
+  float: right;
+  margin-right: 0;
+  transition: all 0.2s ease;
+}
+
+.download-full-report-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(99, 102, 241, 0.4);
+}
+
+.main-content {
+  flex-grow: 1;
+  background: #fafafa;
+  min-height: 100vh;
+}
+.dashboard {
+  padding: 2rem;
+}
+.dashboard-text{
+  font-family: Poppins;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 24px;
+line-height: 18px;
+letter-spacing: 0%;
+color:  #1E1E2D;
+;
+ 
+}
+ 
+.stat-card {
+  border-radius: 20px;
+  border: 1px solid #ECECEC;
+  background: #fff;
+  height: 131px; /* fixed height */
+  display: flex;
+}
+ 
+.stat-card .card-body {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+ 
+.lead-label {
+  font-family: Poppins, sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 100%;
+  color: #4D4D4D;
+}
+ 
+.stat-card h3 {
+  font-size: 32px;
+  font-weight: 700;
+  margin: 6px 0;
+  color: #1E1E2D;
+}
+ 
+.stat-card small {
+  font-size: 12px;
+  color: #777;
+}
+.stats-value{
+  font-family: Poppins;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 32px;
+line-height: 100%;
+letter-spacing: 0%;
+vertical-align: middle;
+color: #2C2C2C;
+}
+.stats-small{
+  font-family: Poppins;
+font-weight: 400;
+font-style: Regular;
+font-size: 12px;
+line-height: 100%;
+letter-spacing: 0%;
+vertical-align: middle;
+color: #7B7B7B;
+}
+ 
+ 
+.tabs-container {
+  width: 400px;
+  height: 45px;
+  background: #F6F8FA;
+  border: 1px solid #EFEFEF;
+  border-radius: 32px;
+  padding: 4px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+ 
+/* Base tab button */
+.tabs-container .tab-btn {
+  flex: 1;
+  height: 37px;
+  border: none;
+  border-radius: 25px;
+  background: transparent;
+  padding: 8px 10px;
+  font-family: Poppins, sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #7A7A7A;
+  cursor: pointer;
+}
+ 
+/* Active tab */
+.tabs-container .tab-btn.active {
+  background: #1E1E2D;
+  color: #FFFFFF;
+}
+.export-btn{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100px;
+height: 40px;
+gap: 8px;
+opacity: 1;
+border-radius: 10px;
+border-width: 1px;
+padding: 8px;
+border: 1px solid #444545;
+background: #fff;
+ 
+}
+.export-text{
+  font-family: Poppins;
+font-weight: 400;
+font-style: Regular;
+font-size: 15px;
+color: #444545;
+line-height: 100%;
+letter-spacing: 0%;
+vertical-align: middle;
+ 
+}
+/* Modal */
+.custom-modal {
+  border-radius: 16px;
+  padding: 10px;
+}
+ 
+.modal-title {
+  font-size: 18px;
+  font-weight: 600;
+}
+ 
+.btn-close {
+  margin-left: auto;
+}
+ 
+/* Date Inputs */
+.date-input-wrapper {
+  position: relative;
+}
+ 
+.datepicker-input {
+  width: 100%;
+  padding-right: 40px; /* leave space for calendar icon */
+  height: 48px;
+  border-radius: 10px;
+}
+ 
+.calendar-icon {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  width: 18px;
+}
+ 
+/* Buttons */
+.clear-btn {
+  border: 1px solid #6c63ff;
+  background: #fff;
+  color: #6c63ff;
+  border-radius: 10px;
+  padding: 8px 20px;
+}
+ 
+.apply-btn {
+  background: #6c63ff;
+  color: #fff;
+  border-radius: 10px;
+  padding: 8px 20px;
+}
+/* Overlay background */
+.custom-scroll-picker-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+}
+ 
+/* Picker box */
+.custom-scroll-picker {
+  background: #fff;
+  border-radius: 16px;
+  padding: 20px 16px;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.1);
+  min-width: 280px;
+  text-align: center;
+}
+ 
+/* Scroll columns */
+.picker-columns {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+ 
+.picker-columns select {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  border: none;
+  outline: none;
+  font-family: Poppins, sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  height: 120px;
+  overflow-y: auto;
+  text-align: center;
+  background: transparent;
+  scrollbar-width: none; /* hide scrollbar firefox */
+}
+ 
+.picker-columns select::-webkit-scrollbar {
+  display: none; /* hide scrollbar chrome */
+}
+ 
+/* Highlight selected option */
+.picker-columns option {
+  padding: 6px 0;
+  color: #999;
+}
+ 
+.picker-columns select option:checked {
+  color: #fff;
+  background: #6c63ff;
+  border-radius: 8px;
+  font-weight: 600;
+}
+ 
+/* Cancel / Save actions */
+.picker-actions {
+  display: flex;
+  justify-content: space-around;
+}
+ 
+.picker-actions button {
+  border: none;
+  background: transparent;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+}
+ 
+.picker-actions button:first-child {
+  color: #6c63ff;
+}
+ 
+.picker-actions button:last-child {
+  color: #6c63ff;
+  font-weight: 600;
+}
+ 
+ 
+/* --- existing styles remain unchanged --- */
+ 
+/* Overlay */
+.custom-scroll-picker-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+}
+ 
+/* Picker box */
+.custom-scroll-picker {
+  background: #fff;
+  border-radius: 16px;
+  padding: 20px 16px;
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.1);
+  min-width: 280px;
+  text-align: center;
+}
+ 
+/* Columns */
+.picker-columns {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  position: relative;
+  margin-bottom: 20px;
+  height: 140px;
+  overflow: hidden;
+}
+ 
+/* Highlight bar */
+.picker-highlight {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 40px;
+  background: #6c63ff;
+  border-radius: 8px;
+  transform: translateY(-50%);
+  pointer-events: none;
+  opacity: 0.15;
+  z-index: 1;
+}
+ 
+/* Scrollable list */
+.scroll-column {
+  flex: 1;
+  overflow-y: scroll;
+  scroll-snap-type: y mandatory;
+  text-align: center;
+  font-family: Poppins, sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  color: #999;
+}
+ 
+.scroll-column div {
+  height: 40px;
+  line-height: 40px;
+  scroll-snap-align: center;
+}
+ 
+/* Active row */
+.scroll-column div.active {
+  background: #6c63ff;
+  color: #fff;
+  border-radius: 8px;
+  font-weight: 600;
+}
+ 
+/* Actions */
+.picker-actions {
+  display: flex;
+  justify-content: space-around;
+}
+ 
+.picker-actions button {
+  border: none;
+  background: transparent;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  color: #6c63ff;
+}
+.picker-actions button:last-child {
+  font-weight: 600;
+}
+/* Custom modal size */
+.custom-filter-modal2 {
+  max-width: 752px !important;
+}
+ 
+.custom-filter-modal2 .modal-content {
+  width: 752px;
+ 
+  border-radius: 16px;
+ 
+}
+.custom-filter-modal3  {
+   max-width: 863px !important;
+ 
+ 
+ 
+}
+.custom-filter-modal3 .modal-content {
+  width: 863px !important;
+ 
+  border-radius: 16px;
+ 
+}
+/* Wrapper for dropdown */
+.dropdown-wrapper {
+  position: relative;
+}
+ 
+.dropdown-wrapper select {
+  appearance: none;
+  width: 100%;
+  height: 50px;
+  border: 1px solid #E2E4E9;
+  border-radius: 8px;
+  font-size: 14px;
+  padding: 0 40px 0 12px;
+  color: #444;
+}
+ 
+.dropdown-icon {
+  width: 25px !important;
+  height: 25px !important;
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+ 
+  pointer-events: none;
+}
+/* 🔹 Remove blue glow from select on focus */
+.filter-dropdown select:focus,
+.filter-dropdown .form-select:focus {
+  outline: none !important;
+  box-shadow: none !important;
+  border-color: #ddd !important; /* optional – keeps it clean */
+}
+.crm-filter-input select:focus,
+.crm-filter-input .form-select:focus {
+  outline: none !important;
+  box-shadow: none !important;
+  border-color: #ddd !important; /* optional – keeps it clean */
+}
+ 
+ 
+.btn-custom-close {
+  background: none;
+  border: none;
+  padding: 0;
+  margin-left: auto; /* push it to the right */
+  cursor: pointer;
+}
+ 
+.btn-custom-close img {
+  width: 24px;
+  height: 24px;
+}
+ 
+ 
+/* Inputs */
+.custom-filter-modal2 .form-control {
+  width: 342px !important;
+  height: 50px !important;
+  border: 1px solid #E2E4E9;
+  border-radius: 8px;
+  font-size: 14px;
+}
+ 
+/* Buttons */
+.btn-clear2 {
+  border: 1px solid #6c5ce7 !important;
+  color: #6c5ce7 !important;
+  background: transparent !important;
+  width: 160px;
+  height: 50px;
+  border-radius: 12px;
+  font-weight: 500;
+}
+ 
+.btn-apply2 {
+  background: #6c5ce7 !important;
+  border: none !important;
+  width: 160px !important;
+  height: 50px !important;
+  border-radius: 12px;
+  font-weight: 500;
+  color: #fff;
+}
+/* Modal Container */
+.custom-filter-modal2 .modal-content {
+  border-radius: 12px;
+  padding: 20px;
+  border: none;
+}
+ 
+/* Title */
+.filter-title {
+ 
+  margin-bottom: 30px !important;
+    font-family: Poppins;
+font-weight: 500;
+font-style: Medium;
+font-size: 20px;
+line-height: 12px;
+letter-spacing: -0.4px;
+color: #171717;
+}
+ 
+/* Close Button */
+.filter-close-btn {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+ 
+/* Labels */
+.filter-label {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 8px;
+  display: block;
+}
+ 
+ 
+/* Date Row */
+.filter-date-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+ 
+/* Date Fields */
+.filter-date-field {
+  flex: 1;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 14px;
+  color: #6b7280;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  cursor: pointer;
+}
+ 
+.filter-date-field span {
+  flex: 1;
+}
+ 
+/* Calendar icon properly aligned inside */
+.calendar-icon {
+  width: 18px;
+  height: 18px;
+  position: absolute;
+  right: 14px;
+  pointer-events: none;
+  opacity: 0.7;
+}
+ 
+ 
+/* Dropdowns */
+.filter-dropdown {
+  position: relative;
+  margin-bottom: 12px;
+}
+ 
+.filter-dropdown select {
+  width: 100%;
+  height: 50px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  appearance: none;
+  background: #fff;
+  color: #BEC2CC;
+  font-family: Poppins;
+font-weight: 300;
+font-size: 16px;
+line-height: 20px;
+letter-spacing: 0%;
+ 
+}
+ 
+.dropdown-icon {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  width: 16px;
+}
+ 
+/* Footer */
+.filter-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 20px;
+}
+ 
+/* Buttons */
+.btn-clear2 {
+  flex: 1;
+  border: 1px solid #7c3aed;
+  color: #7c3aed;
+  background: white;
+  border-radius: 8px;
+  padding: 10px;
+  font-weight: 500;
+  cursor: pointer;
+}
+ 
+.btn-apply2 {
+  flex: 1;
+  background: #7c3aed;
+   width: 160px !important;
+  height: 50px !important;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px;
+  font-weight: 500;
+  cursor: pointer;
+}
+ 
+.btn-clear2:hover {
+  background: #f5f3ff;
+}
+ 
+.btn-apply2:hover {
+  background: #6d28d9;
+}
+

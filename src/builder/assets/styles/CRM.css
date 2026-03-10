@@ -1,0 +1,289 @@
+.crm-container {
+  background: #fff;
+  border-radius: 10px;
+  border: 1px solid #E2E4E9;
+}
+
+.crm-head {
+  font-family: Poppins;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 24px;
+  line-height: 18px;
+  color: #1E1E2D;
+}
+
+/* Tabs container */
+.crm-tabs {
+  background: #F7F7F7;
+  border: 1px solid #E2E4E9;
+  border-radius: 24px;
+  width: 350px;
+  height: 46px;
+  padding: 4px;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Individual tab */
+.crm-tab {
+  border: none;
+  background: transparent;
+  font-family: Poppins;
+  font-weight: 400;
+  font-size: 16px;
+  border-radius: 24px;
+  width: 50%;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #999999;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+/* Active tab */
+.crm-tab.active {
+  background: #1E1E2D;
+  color: #ffffff;
+}
+
+/* Lead card container */
+.crm-card {
+  background: #fff;
+  border: 1px solid #E2E4E9;
+  border-radius: 8px;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+/* When expanded */
+.crm-card.open {
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.05);
+}
+.status-wrapper {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 100px; /* match the longest status width ("Contacted") */
+}
+.status-badge {
+  font-size: 13px;
+  font-weight: 500;
+  padding: 4px 12px;
+  border-radius: 999px;
+  white-space: nowrap;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+/* Leads */
+.status-badge.contacted {
+  background: #77C85226; /* light green bg */
+  color: #28a745;        /* green text */
+}
+
+.status-badge.dead {
+  background: #FF32231A; /* light red bg */
+  color: #FF3223;        /* red text */
+}
+
+/* Invoices */
+.status-badge.processing {
+  background: #007bff1a; /* light blue bg */
+  color: #007bff;        /* blue text */
+}
+
+.status-badge.paid {
+  background: #28a7451a; /* light green bg */
+  color: #28a745;        /* green text */
+}
+
+.status-badge.pending {
+  background: #ffc1071a; /* light yellow bg */
+  color: #ffc107;        /* yellow text */
+}
+
+.status-badge.dead {
+  background: #FF32231A; /* same as leads dead */
+  color: #FF3223;
+}
+
+.crm-expandcardtext{
+font-family: Poppins;
+font-weight: 400;
+font-style: Regular;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0%;
+vertical-align: middle;
+color: #484848;
+}
+.crm-expanded {
+  animation: fadeIn 0.2s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-5px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Dropdown arrow */
+.dropdown-toggle-icon {
+  font-size: 14px;
+  cursor: pointer;
+  margin-left: 6px;
+  user-select: none;
+  color: #666;
+}
+
+.dropdown-toggle-icon:hover {
+  color: #000;
+}
+.crm-lead-name{
+  font-family: Poppins;
+font-weight: 500;
+font-style: Medium;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+vertical-align: middle;
+color: #000000;
+
+}
+.crm-lead-phone-number{
+  font-family: Poppins;
+font-weight: 400;
+font-style: Regular;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0%;
+vertical-align: middle;
+color: #525252;
+}
+.crm-feedback-btn{
+height: 52px;
+gap: 8px;
+width: 100%;
+opacity: 1;
+border-width: 1px;
+border-radius: 7px;
+padding-top: 14px;
+padding-right: 24px;
+padding-bottom: 14px;
+padding-left: 24px;
+background-color: #FFFFFF;
+border: 1px solid #3B3B3B
+
+}
+.crm-openlead-btn{
+  width: 100%;
+height: 52px;
+gap: 8px;
+
+opacity: 1;
+border-radius: 7px;
+padding-top: 14px;
+padding-right: 24px;
+padding-bottom: 14px;
+padding-left: 24px;
+background: #1E1E2D;
+}
+.crm-openlead-text{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Inter;
+font-weight: 600;
+font-style: Semi Bold;
+font-size: 16px;
+line-height: 22px;
+letter-spacing: 0%;
+color: #FFFFFF;
+}
+.crm-feedback-text{
+  font-family: Inter;
+font-weight: 600;
+font-style: Semi Bold;
+font-size: 16px;
+line-height: 22px;
+letter-spacing: 0%;
+color:#3A3A3A;
+}
+.total-leads-crm{
+  font-family: Poppins;
+font-weight: 500;
+font-style: Medium;
+font-size: 15px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #656565;
+}
+.total-leads-crm-value{
+  font-family: Poppins;
+font-weight: 500;
+font-style: Medium;
+font-size: 15px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #4F92FF;
+
+}
+.crm-filter-btn{
+  font-family: Poppins;
+font-weight: 400;
+font-style: Regular;
+font-size: 15px;
+line-height: 100%;
+letter-spacing: 0%;
+vertical-align: middle;
+color: #444545;
+
+}
+.filter-btn-crm {
+  width: 100px;
+height: 40px;
+opacity: 1;
+gap: 8px;
+border-radius: 10px;
+border-width: 1px;
+padding: 8px;
+border: 1px solid #444545;
+background: #fff;
+}
+.add-lead-sticky-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: fixed;
+  width: 145px;
+  height: 47px;
+  right: 40px;          /* distance from right edge */
+  top: 90%;             /* center vertically */
+  transform: translateY(-50%);
+  z-index: 1050;        /* above all content */
+  background-color: #000;
+  color: #fff;
+  border: none;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+  transition: all 0.3s ease;
+}
+
+.add-lead-sticky-btn:hover {
+  background-color: #222;
+  transform: translateY(-50%) scale(1.05);
+}
+.lead-datalabel{
+  font-family: Poppins;
+  margin-top: 10px;
+font-weight: 400;
+font-style: Regular;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0%;
+vertical-align: middle;
+color: #525252;
+}

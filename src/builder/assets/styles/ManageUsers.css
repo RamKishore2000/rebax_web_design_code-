@@ -1,0 +1,228 @@
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+
+  background: rgba(0, 0, 0, 0.35);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1050;
+}
+
+.modal-content {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  width: 863px;
+ 
+  max-width: 95%;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.modal-header h6 {
+  font-weight: 600;
+}
+
+.btn-close {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.manage-users-card {
+  border-radius: 12px;
+  background: #fff;
+  border: 1px solid #e6e6e6;
+}
+
+/* Tabs wrapper */
+.manage-tabs {
+  width: 341px;
+  height: 49px;
+  border-radius: 32px;
+  border: 1px solid #efefef;
+  background: #f6f8fa;
+  padding: 6px 4px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.manage-tab {
+  height: 37px;
+  border-radius: 28px;
+  padding: 8px 10px;
+  cursor: pointer;
+
+  /* Typography */
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0.02em;
+  color: #7a7a7a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.manage-tab.active {
+  background: #1e1e2d;
+  color: #ffffff;
+}
+
+
+.add-user-link {
+font-family: Poppins;
+font-weight: 500;
+font-style: Medium;
+font-size: 15px;
+line-height: 100%;
+letter-spacing: 2%;
+color: #6F70FA;
+}
+.no-users-text {
+  color: #e74c3c;
+  font-size: 0.9rem;
+}
+
+.user-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px;
+  height: 75px;
+  margin-bottom: 10px;
+  border: 1px solid #E2E4E9;
+  border-radius: 14px;
+  background: #fff;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+
+}
+
+.user-info img {
+ 
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 12px;
+}
+
+.user-name {
+  font-family: Poppins;
+font-weight: 500;
+font-style: Medium;
+font-size: 15px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #000000;
+
+}
+
+.user-region {
+  font-family: Poppins;
+font-weight: 400;
+font-style: Regular;
+font-size: 12px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #555555;
+}
+
+
+.user-btn-edit {
+    display: flex;
+  align-items: center;
+  justify-content: center;
+ width: 90px;
+height: 35px;
+gap: 8px;
+opacity: 1;
+border-radius: 6px;
+border-width: 1px;
+background: none;
+border: 1px solid #6F70FA;
+
+}
+
+.user-btn-delete {
+    display: flex;
+  align-items: center;
+  justify-content: center;
+width: 90px;
+height: 35px;
+gap: 8px;
+opacity: 1;
+border-radius: 6px;
+border-width: 1px;
+background: transparent;
+border: 1px solid #FF4C4C
+
+}
+.user-btn-edittext{
+font-family: Poppins;
+font-weight: 500;
+font-style: Medium;
+font-size: 14px;
+line-height: 20px;
+letter-spacing: 0px;
+color: #6F70FA;
+
+}
+.user-btn-deletetext{
+    font-family: Poppins;
+font-weight: 500;
+font-style: Medium;
+font-size: 14px;
+line-height: 20px;
+letter-spacing: 0px;
+color: #FF4C4C;
+
+}
+.typeofuser{
+font-family: Manrope;
+font-weight: 500;
+font-style: Medium;
+font-size: 14px;
+line-height: 12px;
+letter-spacing: 0px;
+color: #808080;
+}
+.typeofuserinput{
+height: 44px;
+gap: 10px;
+opacity: 1;
+border-radius: 10px;
+border-width: 1px;
+border: 1px solid #CFD3D4
+
+}
+.save-btn-manage{
+    width: 290px;
+height: 52px;
+gap: 8px;
+opacity: 1;
+border-radius: 10px;
+background: #6F70FA;
+border: none;
+
+}
+.save-btn-managertext{
+    font-family: Manrope;
+font-weight: 700;
+font-style: Bold;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #FFFFFF;
+}

@@ -1,0 +1,198 @@
+/* Unique prefix ploc- for Popular Locations page */
+
+/* page + shell */
+.ploc-page {
+  min-height: 100vh;
+  background: #fafafa;
+  color: #0f172a;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+}
+
+
+
+
+.ploc-meta-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 18px;
+  margin: 8px 0 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ploc-meta-cell {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.ploc-meta-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ploc-meta-icon {
+  width: 12px;
+  height: 12px;
+  object-fit: contain;
+}
+
+.ploc-meta-text {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.ploc-meta-value {
+  font-weight: 700;
+  color: #6F70FA;
+  font-size: 13px;
+}
+
+
+
+/* content wrap (keeps TopNav + main) */
+.ploc-content-wrap {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* container card (header + grid) */
+.ploc-container-card {
+  border-radius: 12px;
+  border: 1px solid #eceff3;
+}
+
+/* header row */
+.ploc-header-row {
+  width: 100%;
+}
+.ploc-header-left { display:flex; align-items:center; gap:12px; }
+.ploc-back-btn {
+  background: #fff;
+  border: 1px solid #e6e9ee;
+  border-radius: 8px;
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+.ploc-page-title { font-size: 20px; font-weight: 700; margin:0; }
+
+/* filters */
+.ploc-label { font-size: 12px; color: #6b7280; margin-bottom:4px; }
+.ploc-select { min-width: 160px; padding: 6px 10px; border-radius: 8px; border:1px solid #e6e9ee; }
+.ploc-apply-btn { padding: 8px 14px; border-radius: 8px; }
+
+/* grid: two columns with consistent gaps */
+.ploc-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+/* each item card */
+.ploc-item-card {
+  border-radius: 10px;
+  border: 1px solid #eceff3;
+  background: #fff;
+  overflow: hidden;
+  height: auto;
+}
+
+/* inside item */
+.ploc-item-body { padding: 14px; }
+
+/* rank (left small circle) */
+.ploc-rank {
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  border: 1px solid #e6e9ee;
+  display: grid;
+  place-items: center;
+  font-weight: 600;
+  color: #111827;
+  margin-right: 12px;
+  flex-shrink: 0;
+}
+
+/* title line */
+.ploc-location-title {
+  font-size: 12px;
+  font-weight: 500;
+  color: #3F3F3F;
+ 
+  height: 12px;
+  margin-bottom: 10px;
+}
+
+.border-lineee {
+  border-bottom: 1px solid #e5e7eb; /* light grey line */
+  margin: 8px 0 10px 0;             /* spacing above/below */
+  width: 360px;
+}
+.ploc-location-pin { margin-left: 4px; color: #6b7280; font-size: 12px; margin-bottom: 1px;}
+
+/* stats list - 2 columns in visual but each row shown vertically like screenshot */
+.ploc-stats-list {
+  margin-top: 8px;
+  padding: 0;
+  list-style: none;
+}
+
+/* single stat row */
+.ploc-stat-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 0;
+  border-radius: 6px;
+}
+
+.btn ploc-back-btn{
+    border: none;
+    font-size: 35px;
+    justify-content: end;
+    margin-bottom: 30px;
+    margin-right: -11px;
+}
+
+/* left block (icon + label) */
+.ploc-stat-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #6b7280;
+  font-size: 13px;
+}
+
+/* small emoji icons style (or replace with SVG img) */
+.ploc-stat-icon {
+  width: 16px;
+  height: 16px;
+  display: inline-block;
+  font-size: 14px;
+}
+
+/* right value */
+.ploc-stat-value {
+  color: #6F70FA;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+/* small responsive tuning: keep things centered on very wide screens */
+@media (min-width: 1800px) {
+  .ploc-container-card, .ploc-grid { max-width: 1680px; margin-left:auto; margin-right:auto; }
+}
+
+/* small screens: stack single column (if needed) */
+@media (max-width: 991px) {
+  .ploc-grid { grid-template-columns: 1fr; }
+  .ploc-select { min-width: 140px; }
+}

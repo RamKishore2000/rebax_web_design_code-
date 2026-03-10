@@ -1,0 +1,287 @@
+.account-card{
+  border-radius: 12px;
+  border: 1px solid #E2E4E9;
+  
+  background: #fff;
+}
+.account-card1 {
+  border: 1px solid #E2E4E9;
+  border-top: none;           /* ✅ removes top border */
+  border-radius: 0 0 12px 12px; /* ✅ No top radius, only bottom rounded */
+  background: #fff;
+}
+
+.account-settings {
+  font-family: 'Poppins', sans-serif;
+  color: #1b1b1f;
+ 
+}
+
+.banner {
+  border-radius: 10px;
+  position: relative;
+  height: 226px;   /* fixed banner height */
+}
+
+.banner-img {
+  width: 100%;
+  height: 100%;          /* fill banner height */
+  object-fit: cover;     /* crop without distortion */
+  border-radius: 10px;   /* round only banner edges */
+}
+
+.profile-logo {
+  position: absolute;
+  bottom: -55px;          /* pushes it below banner */
+  left: 20px;
+  width: 110px;           /* circle wrapper */
+  height: 110px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 4px solid #fff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15); /* optional nice shadow */
+}
+
+.profile-logo img {
+  width: 100%;            /* fill wrapper */
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+/* Add space after banner so content starts below circle */
+.banner + .profile-info {
+  margin-top: 70px; /* matches circle overlap */
+}
+
+.membership-box {
+  background: #27A3761A;
+  border-radius: 12px;
+
+  border: 1px solid #eee;
+}
+
+.setting-items {
+  background: #fff;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+.about-card{
+
+border-radius: 10px;
+border-width: 1px;
+border: 1px solid #DDDCDC;
+opacity: 1;
+
+}
+
+.logout-btn {
+  background: #fff1f1 !important;
+  font-weight: 600;
+}
+.profile-name{
+  font-family: Poppins;
+font-weight: 500;
+font-style: Medium;
+font-size: 18px;
+
+line-height: 100%;
+letter-spacing: -2%;
+color: #061F35;
+}
+.profile-location{
+  font-family: Manrope;
+font-weight: 500;
+font-style: Medium;
+font-size: 13px;
+line-height: 100%;
+letter-spacing: 2%;
+
+color: #061F35;
+}
+
+.profile-idexp{
+  font-family: Manrope;
+font-weight: 500;
+font-style: Medium;
+font-size: 12px;
+line-height: 100%;
+letter-spacing: 2%;
+color: #666666;
+}
+.profile-idexp img {
+  vertical-align: middle; /* aligns icon with text */
+  margin-top: -2px;       /* fine-tune if still slightly off */
+}
+.profile-aboutme{
+  font-family: Poppins;
+font-weight: 500;
+font-style: Medium;
+font-size: 20px;
+line-height: 100%;
+letter-spacing: 2%;
+color: #000000;
+}
+.profile-membership{
+  font-family: Poppins;
+font-weight: 500;
+font-style: Medium;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 2%;
+color: #000000;
+
+}
+.profile-abouttext{
+  font-family: Poppins;
+  justify-content: center;
+font-weight: 400;
+font-style: Regular;
+font-size: 12px;
+line-height: 150%;
+letter-spacing: 2%;
+color: #505050;
+}
+.account-membershipplan{
+  font-family: Manrope;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 2%;
+color: #373737;
+
+}
+.account-membershipstatus{
+  font-family: Manrope;
+font-weight: 600;
+padding: 10px;
+border-radius: 6px;
+font-style: SemiBold;
+font-size: 15px;
+line-height: 100%;
+letter-spacing: 2%;
+color: #fff;
+background:  #27A376;
+
+}
+.account-daysremaining{
+  font-family: Manrope;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 15px;
+
+line-height: 100%;
+letter-spacing: 2%;
+color: #666666;
+}
+.account-renewalDate{
+  font-family: Manrope;
+font-weight: 500;
+font-style: Medium;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 2%;
+color: #666666;
+}
+.account-membershipdaysleft{
+  font-family: Manrope;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 15px;
+line-height: 100%;
+letter-spacing: 2%;
+color: #000000;
+}
+.upgrade-packagebtn {
+  width: 290px;
+height: 52px;
+border-radius: 12px;
+border-width: 1px;
+opacity: 1;
+gap: 8px;
+padding-top: 16px;
+padding-right: 32px;
+padding-bottom: 16px;
+padding-left: 32px;
+background: #6F70FA;
+border: none;
+
+}
+.upgrade-packagebtntext{
+  font-family: Poppins;
+font-weight: 500;
+font-style: Medium;
+font-size: 18px;
+line-height: 20px;
+letter-spacing: 0px;
+color: #FFFFFF;
+}
+.billing-summarytext{
+  font-family: Poppins;
+font-weight: 500;
+font-style: Medium;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 2%;
+color: #000000;
+}
+.setting-item{
+height: 70px;
+cursor: pointer;
+border-radius: 14px !important;
+border-width: 1px;
+opacity: 1;
+gap: 30px;
+padding-top: 16px;
+padding-right: 14px;
+padding-bottom: 16px;
+padding-left: 14px;
+border: 1px solid #E2E4E9
+}
+.Log-out{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 70px;
+border-radius: 14px !important;
+border-width: 1px;
+opacity: 1;
+gap: 30px;
+padding-top: 16px;
+padding-right: 14px;
+padding-bottom: 16px;
+padding-left: 14px;
+border: none;
+background: #FEF2F2;
+}
+.logout-text{
+  
+  font-family: Poppins;
+font-weight: 500;
+font-style: Medium;
+font-size: 18px;
+line-height: 20px;
+letter-spacing: 0px;
+color: #DC2626;
+}
+.logout-btn{
+  
+  border: none;
+  background: transparent;
+}
+.profile-edit-btn{
+  width: 59px;
+height: 30px;
+border-radius: 60px;
+border-width: 1px;
+opacity: 1;
+gap: 4px;
+padding-top: 4px;
+padding-right: 14px;
+padding-bottom: 4px;
+padding-left: 14px;
+background: transparent;
+border: 1px solid #262626
+
+}

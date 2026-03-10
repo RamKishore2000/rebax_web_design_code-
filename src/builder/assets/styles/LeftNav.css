@@ -1,0 +1,62 @@
+.leftnav1 {
+  width: 250px !important;
+  flex-shrink: 0 !important;  
+  height: 100vh;      
+  position: sticky;    
+  top: 0;
+
+  z-index: 1040;
+  background: #fff;
+
+}
+
+
+.rebax-text{
+  font-family: Poppins;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 24px;
+line-height: 100%;
+letter-spacing: 0%;
+
+color: #343434;
+
+}
+.leftnav1 .nav-link {
+  display: flex;
+  align-items: center;
+  gap: 16px;   /* 👈 adds 16px space between icon and label */
+  
+  font-family: Poppins;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 100%;
+  color: #000000;
+  background: transparent;
+  border: none;
+  padding: 10px 12px;
+}
+
+
+
+
+.leftnav1 .nav-link.active {
+  background-color: #6f70fa;
+  border-radius: 12px;
+  width: 220px;
+  height: 47px;
+  color: #fff;
+  
+  font-family: Poppins;
+font-weight: 400;
+font-style: Regular;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0%;
+vertical-align: middle;
+
+}
+
+.leftnav1 .nav-link img {
+  margin-right: 1px;
+}

@@ -1,0 +1,694 @@
+/* Billing Summary Page */
+.billing-summary-page {
+  padding: 20px;
+  background: #FAFBFC;
+  min-height: 100vh;
+}
+
+.billing-summary-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* Header */
+.billing-summary-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.billing-back-btn {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 0;
+}
+
+.billing-back-btn img {
+  width: 24px;
+  height: 24px;
+}
+
+.billing-title {
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-size: 20px;
+  color: #171717;
+  margin: 0;
+}
+
+.billing-icon-btn {
+  width: 40px;
+  height: 40px;
+  border: 1px solid #E2E4E9;
+  border-radius: 8px;
+  background: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.billing-icon-btn:hover {
+  background: #F7F7F7;
+}
+
+.billing-icon-btn img {
+  width: 18px;
+  height: 18px;
+}
+
+/* Tabs */
+.billing-tabs1 {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.billing-tab {
+  padding: 8px 20px;
+  border: none;
+  background: #F5F5F5;
+  border-radius: 24px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  color: #666666;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.billing-tab.active {
+  background: #1E1E2D;
+  color: #FFFFFF;
+}
+
+/* Stats Cards */
+.billing-stats-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.billing-stat-card {
+  background: #FFFFFF;
+  border: 1px solid #E2E4E9;
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.stat-label {
+  font-family: "Manrope", sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  color: #666666;
+}
+
+.stat-value {
+  font-family: "Manrope", sans-serif;
+  font-weight: 700;
+  font-size: 28px;
+  color: #1E1E2D;
+}
+
+.stat-change {
+  font-family: "Manrope", sans-serif;
+  font-weight: 500;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.stat-change.positive {
+  color: #10B981;
+}
+
+.stat-change.negative {
+  color: #EF4444;
+}
+
+/* Fixed Add Expense Button */
+.add-expense-btn-fixed {
+  position: fixed;
+  right: 36px;
+  bottom: 36px;
+  width: 180px;
+  height: 54px;
+  background: #1E1E2D;
+  border: none;
+  border-radius: 10px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  color: #FFFFFF;
+  cursor: pointer;
+  box-shadow: 0 8px 24px rgba(30, 30, 45, 0.3);
+  z-index: 1000;
+  transition: all 0.3s ease;
+}
+
+.add-expense-btn-fixed:hover {
+  background: #2D2D3F;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 32px rgba(30, 30, 45, 0.4);
+}
+
+/* Sections */
+.billing-section {
+  margin-bottom: 30px;
+}
+
+.section-title {
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-size: 18px;
+  color: #1E1E2D;
+  margin-bottom: 16px;
+}
+
+/* Billing List - 2 columns for expenses */
+.billing-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+/* Invoice Grid - 2 columns */
+.billing-invoice-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.billing-item {
+  background: #FFFFFF;
+  border: 1px solid #E2E4E9;
+  border-radius: 12px;
+  padding: 16px 20px;
+}
+
+/* Invoice Card */
+.invoice-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.invoice-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.invoice-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.invoice-id {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  color: #999999;
+}
+
+.invoice-name-date {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.billing-name {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  color: #1E1E2D;
+}
+
+.invoice-date-small {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  color: #999999;
+}
+
+.invoice-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 12px;
+  margin-top: 50px;
+}
+
+.invoice-icon-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.invoice-icon,
+.attachment-icon {
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+}
+
+.invoice-label {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  color: #808080;
+}
+
+.billing-status {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-size: 12px;
+}
+
+.billing-status.paid {
+  
+  color: #34C759;
+}
+
+.billing-status.requested {
+  background: #FEF3C7;
+  color: #D97706;
+}
+
+.billing-status.discounted {
+  
+  color: #71C04D;
+}
+
+.billing-price {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  color: #1E1E2D;
+  margin-top: 4px;
+}
+
+.attachment-label {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  color: #999999;
+}
+
+/* Expense Card */
+.expense-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 20px;
+}
+
+.expense-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.expense-title {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  color: #1E1E2D;
+}
+
+.expense-invoice {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.expense-invoice-icon {
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+}
+
+.expense-invoice-text {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  color: #EF4444;
+}
+
+.expense-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.expense-status {
+  margin-bottom: 4px;
+}
+
+.expense-amount {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  color: #1E1E2D;
+}
+
+.expense-date {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  color: #999999;
+}
+
+/* Add Expense Modal */
+.expense-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  padding: 20px;
+  overflow-y: auto; /* ✅ Allow scrolling when modal exceeds viewport */
+}
+
+.expense-modal {
+  width: 100%;
+  max-width: 500px;
+  background: #FFFFFF;
+  border-radius: 16px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  max-height: 90vh; /* ✅ Prevent modal from exceeding screen height */
+  overflow: hidden; /* Hide scrollbar from modal edges */
+}
+
+.expense-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 24px;
+  border-bottom: 1px solid #E2E4E9;
+}
+
+.expense-modal-title {
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-size: 18px;
+  color: #1E1E2D;
+  margin: 0;
+}
+
+.expense-modal-close {
+  width: 32px;
+  height: 32px;
+  border: none;
+  background: transparent;
+  font-size: 24px;
+  color: #666666;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.expense-modal-close:hover {
+  color: #1E1E2D;
+}
+
+.expense-modal-body {
+  padding: 24px;
+  
+  overflow-y: auto; /* ✅ Scroll inside modal if content overflows */
+  flex: 1; /* Allow flexible height for the scrollable area */
+}
+
+.expense-form-group {
+  margin-bottom: 20px;
+}
+
+.expense-label {
+  display: block;
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  color: #1E1E2D;
+  margin-bottom: 8px;
+}
+
+.expense-input {
+  width: 100%;
+  height: 48px;
+  padding: 12px 16px;
+  border: 1px solid #CFD3D4;
+  border-radius: 8px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  color: #1E1E2D;
+  transition: all 0.3s ease;
+}
+
+.expense-input:focus {
+  outline: none;
+  border-color: #6F70FA;
+}
+
+.expense-input::placeholder {
+  color: #999999;
+}
+
+/* Upload Area */
+.expense-upload-area {
+  margin-top: 8px;
+}
+
+.expense-upload-box {
+  border: 2px dashed #CFD3D4;
+  border-radius: 12px;
+  padding: 30px 20px;
+  text-align: center;
+  background: #FAFBFC;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-height: 180px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.expense-upload-box:hover {
+  border-color: #6F70FA;
+  background: #F8F8FF;
+}
+
+.upload-icon {
+  font-size: 40px;
+  margin-bottom: 16px;
+}
+
+.upload-text {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  color: #666666;
+  margin-bottom: 0;
+}
+
+.upload-link {
+  color: #6F70FA;
+  text-decoration: none;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.upload-link:hover {
+  text-decoration: underline;
+}
+
+.upload-format-text {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  color: #999999;
+  margin-top: 12px;
+  margin-bottom: 0;
+}
+
+.upload-subtext {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  color: #999999;
+  margin-bottom: 4px;
+}
+
+.upload-size {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-size: 11px;
+  color: #CCCCCC;
+}
+
+/* Uploaded File */
+.uploaded-file {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  background: #F8F9FA;
+  border: 1px solid #E2E4E9;
+  border-radius: 8px;
+}
+
+.file-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.file-icon {
+  font-size: 32px;
+}
+
+.file-details {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.file-name {
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  color: #1E1E2D;
+}
+
+.file-size {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  color: #666666;
+}
+
+.file-remove {
+  width: 36px;
+  height: 36px;
+  border: none;
+  background: transparent;
+  font-size: 20px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.file-remove:hover {
+  transform: scale(1.1);
+}
+
+/* Modal Footer */
+.expense-modal-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 20px 24px;
+  border-top: 1px solid #E2E4E9;
+}
+
+.expense-btn-cancel,
+.expense-btn-add {
+  flex: 1;
+  height: 48px;
+  border: none;
+  border-radius: 8px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.expense-btn-cancel {
+  background: #F3F4F6;
+  color: #666666;
+}
+
+.expense-btn-cancel:hover {
+  background: #E5E7EB;
+}
+
+.expense-btn-add {
+  background: #6F70FA;
+  color: #FFFFFF;
+}
+
+.expense-btn-add:hover {
+  background: #5B5CE8;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .billing-stats-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .billing-stats-row {
+    grid-template-columns: 1fr;
+  }
+
+  .billing-invoice-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .billing-list {
+    grid-template-columns: 1fr;
+  }
+
+  .invoice-card {
+    flex-direction: column;
+  }
+
+  .invoice-right {
+    align-items: flex-start;
+    width: 100%;
+  }
+
+  .expense-card {
+    flex-direction: column;
+  }
+
+  .expense-right {
+    align-items: flex-start;
+    width: 100%;
+  }
+
+  .add-expense-btn-fixed {
+    right: 20px;
+    bottom: 20px;
+    width: 150px;
+  }
+}

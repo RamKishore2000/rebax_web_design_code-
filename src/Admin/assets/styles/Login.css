@@ -1,0 +1,231 @@
+.builder-login-container {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden; /* prevent scrolling */
+}
+
+.left-col1 {
+  flex: 1;
+  background-color: #6f70fa;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  overflow: hidden; /* ensures image won't overflow */
+}
+
+.builder-title {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-size: 44px;
+  line-height: 22px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.builder-img {
+  width: 100%;
+  height: 100%;
+   max-height: 90vh; 
+  object-fit: cover;    
+  object-position: top;   
+}
+
+
+.right-col {
+  flex: 1;
+  background: #ffffff;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* Tabs */
+.tab-container {
+  width: 350px;
+  height: 52px;
+  background: #eceff7;
+  border: 1px solid #efefef;
+  border-radius: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4px;
+}
+
+.tab-active {
+  width: 174px;
+  height: 44px;
+  background: #6f70fa;
+  border-radius: 24px;
+  box-shadow: 0px 2px 4px 0px #0000000f;
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.tab-inactive {
+  width: 174px;
+  height: 44px;
+  border-radius: 24px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  color: #999999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+/* Inputs */
+.custom-input {
+  border-radius: 12px;
+  height: 48px;
+  font-size: 14px;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 15px;
+  top: 65%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 18px;
+  color: #666;
+}
+
+.forgot-link {
+  font-size: 14px;
+  color: #6f70fa;
+  text-decoration: none;
+}
+
+.forgot-link:hover {
+  text-decoration: underline;
+}
+
+/* Login Button */
+.login-btn {
+  background: #6f70fa;
+  border-radius: 12px;
+  height: 48px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  color: #fff;
+  font-size: 16px;
+  border: none;
+}
+.login-label-text{
+    font-family: Manrope;
+font-weight: 500;
+font-style: Medium;
+font-size: 14px;
+line-height: 12px;
+letter-spacing: 0px;
+color: #808080;
+}
+.login-builder-input{
+    width: 342px !important;
+height: 50px;
+border-radius: 10px;
+border-width: 1px;
+opacity: 1;
+gap: 10px;
+padding-top: 8px;
+padding-right: 12px;
+padding-bottom: 8px;
+padding-left: 12px;
+border: 1px solid #E2E4E9
+
+}
+.login-builder-input:focus{
+  outline: none !important;
+  box-shadow: none !important;
+  border-color: #ddd !important; /* optional – keeps it clean */
+}
+.custom-input:focus{
+  outline: none !important;
+  box-shadow: none !important;
+  border-color: #ddd !important; /* optional – keeps it clean */
+}
+.builder-login-remember{
+    font-family: Manrope;
+font-weight: 500;
+font-style: Medium;
+font-size: 16px;
+line-height: 10.3px;
+letter-spacing: -0.6%;
+color: var(--text-main-900, #0A0D14);
+
+}
+.builder-forgot-pass{
+font-family: Manrope;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 16px;
+line-height: 12px;
+letter-spacing: 0px;
+color: #2F78EE;
+}
+.login-btn-text{
+    font-family: Poppins;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 20px;
+line-height: 20px;
+letter-spacing: 0px;
+color: #fff;
+
+}
+/* Hide scrollbar but keep scrolling */
+.register-form::-webkit-scrollbar {
+  display: none; /* Chrome, Safari */
+}
+
+.register-form {
+  -ms-overflow-style: none;  /* IE & Edge */
+  scrollbar-width: none;     /* Firefox */
+}
+.validation-badge {
+               /* as per your value */
+  height: 28px;
+  border-radius: 5px;
+  padding: 8px;
+  font-family: "Manrope", sans-serif;
+  font-weight: 500;
+  font-size: 13px;
+  line-height: 12px;
+  letter-spacing: 0px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e9ecef; /* inactive (light grey) */
+  color: #6c757d;      /* muted text */
+}
+
+.validation-badge.active {
+  background: #6F70FA; /* active background */
+  color: #ffffff;      /* white text */
+  
+height: 28px;
+border-radius: 5px;
+
+opacity: 1;
+gap: 4px;
+padding: 8px;
+
+}
+
+

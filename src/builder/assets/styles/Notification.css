@@ -1,0 +1,569 @@
+/* ========= MAIN CARD ========= */
+.ntf-container-card {
+  border: none !important;
+  border-radius: 16px !important;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+  background: #fff;
+  padding: 10px 8px;
+}
+
+/* ========= SECTION HEADER ========= */
+.ntf-group-header {
+  font-weight: 600;
+  color: #5b5b5b;
+  font-size: 15px;
+  margin-bottom: 10px;
+  margin-left: 8px;
+}
+
+/* ========= NOTIFICATION ITEM ========= */
+.ntf-item {
+  border: 1px solid #ededed;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.03);
+  transition: all 0.2s ease;
+}
+
+.ntf-item:hover {
+  transform: translateY(-1px);
+  box-shadow: 0px 3px 10px rgba(0, 0, 0, 0.06);
+}
+
+.ntf-item .card-body {
+  padding: 14px 18px;
+}
+
+/* ========= ICON ========= */
+.ntf-icon-wrap {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ntf-item-icon {
+  width: 22px;
+  height: 22px;
+}
+
+/* ========= TEXT ========= */
+.ntf-item-title {
+  font-weight: 600;
+  font-size: 15px;
+  color: #1e1e1e;
+  margin-bottom: 3px;
+}
+
+.ntf-item-sub {
+  font-size: 13px;
+  color: #7b7b7b;
+}
+
+/* ========= TIME + DOT ========= */
+.ntf-time {
+  font-size: 13px;
+  color: #9a9a9a;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.ntf-dot1 {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #9292FF; /* purple-blue dot */
+  display: inline-block;
+}
+.ntf-item-icon{
+  width: 42px;
+  height: 42px;
+}
+/* ========= HIGHLIGHT BACKGROUNDS ========= */
+.ntf-item[style*="F0F1FF8C"] {
+  background: #f0f1ff8c !important;
+  border: 1px solid #dcdcff !important;
+}
+
+.ntf-item[style*="FACC150F"] {
+  background: #facc150f !important;
+  border: 1px solid #fde68a !important;
+}
+
+/* ========= HEADER ROW ========= */
+.ntf-header-row {
+  padding: 0 6px;
+}
+
+/* ========= TITLE ========= */
+.ntf-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+/* ========= MARK ALL BTN ========= */
+.ntf-markall-btn {
+  background: #ffffff;
+  border: 1px solid #e2e2e2;
+  color: #3b3b3b;
+  font-weight: 500;
+  padding: 6px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  transition: all 0.2s ease;
+}
+
+.ntf-markall-btn:hover {
+  background: #4f46e5;
+  color: #fff;
+  border-color: #4f46e5;
+}
+
+/* ========= BACK BUTTON ========= */
+.ntf-back-btn {
+  background: transparent;
+  border: none;
+  outline: none;
+  padding: 0;
+}
+
+/* ========= SPACING ========= */
+.ntf-group {
+  margin-bottom: 32px;
+}
+/* --- New Agent Modal Styles --- */
+
+/* Override Bootstrap's modal-content to remove double card */
+.new-agent-modal-content {
+  width: 393px !important;
+  border: none !important;
+  border-radius: 16px !important;
+  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.1) !important;
+  background: linear-gradient(180.34deg, #ffffff 47.94%, #6f70fa 317.7%) !important;
+  padding: 20px 22px !important;
+  font-family: "Poppins", sans-serif !important;
+}
+
+/* Center properly */
+.new-agent-modal-dialog {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+/* Header */
+.new-agent-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.new-agent-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #6f70fa;
+  margin: 0;
+}
+
+.new-agent-close {
+  width: 22px;
+  height: 22px;
+  cursor: pointer;
+}
+
+/* Body */
+.new-agent-body {
+  position: relative;
+  color: #333;
+  font-size: 14px;
+}
+
+.new-agent-body p {
+  margin: 0 0 4px 0;
+}
+
+.city-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.city-row p {
+  margin: 0;
+  font-size: 14px;
+  color: #333;
+}
+
+.view-profile-btn {
+ width: 83px;
+height: 28px;
+opacity: 1;
+border-radius: 7px;
+gap: 8px;
+background: #FEF3D5;
+border: none;
+
+}
+.view-profile-btntext{
+  font-family: Manrope;
+font-weight: 600;
+
+font-size: 12px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+color: #262626 !important;
+
+}
+.view-profile-btntext{
+  font-family: Manrope;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 12px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+color: #FFFFFF;
+}
+.new-agent-input {
+  width: 100%;
+  height: 100px;
+  border-radius: 10px;
+  border: 1px solid #6f70fa4d;
+  margin-top: 10px;
+  padding: 10px;
+  font-size: 14px;
+  color: #333;
+  resize: none;
+  background: #fff;
+}
+
+/* Footer */
+.new-agent-footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 16px;
+}
+
+.reject-btn {
+  flex: 1;
+  height: 44px;
+  margin-right: 10px;
+  background: transparent !important;
+ border: 1px solid #747474 !important;
+  color: #747474 !important;
+  font-weight: 500;
+  border-radius: 10px !important;
+  transition: all 0.3s ease;
+}
+
+.accept-btn {
+  flex: 1;
+  height: 44px;
+  background: #272624 !important;
+  border: none !important;
+  color: #FFFFFF !important;
+  font-weight: 700;
+  border-radius: 10px !important;
+  transition: all 0.3s ease;
+}
+
+
+
+.accept-btn:hover {
+  opacity: 0.9;
+}
+.notify-namelabel{
+  font-family: Manrope;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #7A7A7A;
+}
+.notify-labeltext{
+  font-family: Manrope;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 14px;
+
+line-height: 100%;
+letter-spacing: 0%;
+color: #2C2C2C;
+}
+/* Center modal */
+.new-lead-modal-dialog {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+ 
+  margin: 1rem auto !important; /* Bootstrap default margin, allows breathing space */
+}
+.new-lead-modal-content {
+  width: 393px !important;
+  
+  height: auto !important; /* grows naturally with content */
+
+  
+  border: none !important;
+  border-radius: 16px !important;
+  background: linear-gradient(155.12deg, #F2BC4A 9.03%, #F9D78D 128.49%) !important;
+  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.1) !important;
+  padding: 0px 24px !important;
+  font-family: "Manrope", sans-serif !important;
+  color: #2c2c2c;
+}
+
+.assign-modal-dialog {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin: 1rem auto !important; /* keeps breathing space around modal */
+}
+
+.assign-modal-content {
+  width: 420px !important;
+  
+  height: auto !important; /* grows with content */
+  border: none !important;
+  border-radius: 16px !important;
+  background: linear-gradient(155.12deg, #F2BC4A 9.03%, #F9D78D 128.49%) !important;
+  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.1) !important;
+  padding: 22px 24px !important;
+  font-family: "Manrope", sans-serif !important;
+  color: #2c2c2c;
+}
+
+.new-lead-modal-content::-webkit-scrollbar {
+  display: none !important;
+ 
+}
+.new-lead-modal-content::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 4px;
+}
+
+
+
+/* Header */
+.new-lead-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.new-lead-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1e1e1e;
+  margin: 0;
+}
+
+.new-lead-close {
+  width: 22px;
+  height: 22px;
+  cursor: pointer;
+}
+
+/* Registered By */
+.new-lead-registered {
+  font-weight: 600;
+  color: #2c2c2c;
+  margin-top: 4px;
+  font-size: 14px;
+}
+
+/* View Profile Button */
+.new-lead-view-btn {
+  background: #fff !important;
+  border: none !important;
+  font-weight: 600 !important;
+  font-size: 13px !important;
+  color: #000 !important;
+  border-radius: 8px !important;
+  height: 32px;
+  width: 110px;
+  margin: 8px 0 10px;
+}
+
+/* Lead Details Title with lines */
+.lead-details-header {
+  text-align: center;
+  font-weight: 600;
+  font-size: 14px;
+  color: #2c2c2c;
+  margin: 12px 0;
+  position: relative;
+}
+
+.lead-details-header::before,
+.lead-details-header::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 40%;
+  height: 1px;
+  background: #000;
+}
+
+.lead-details-header::before {
+  left: 0;
+}
+/* === Responsive Auto-Height Modal (Assign Registered Lead) === */
+.assign-modal-dialog {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+ 
+  margin: 1rem auto !important; /* keeps breathing space around modal */
+}
+
+.assign-modal-content {
+  width: 420px !important;
+  
+  height: auto !important; /* grows with content */
+  border: none !important;
+  border-radius: 16px !important;
+  background: linear-gradient(155.12deg, #F2BC4A 9.03%, #F9D78D 128.49%) !important;
+  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.1) !important;
+  padding: 22px 24px !important;
+  font-family: "Manrope", sans-serif !important;
+  color: #2c2c2c;
+}
+
+/* Optional: subtle scrollbar for long content */
+.assign-modal-content::-webkit-scrollbar {
+ display: none !important;
+}
+.assign-modal-content::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 4px;
+}
+
+/* Prevent body scroll when modal is open */
+.modal-open {
+  overflow: hidden;
+}
+
+
+.lead-details-header::after {
+  right: 0;
+}
+
+/* Lead details text */
+.lead-detail-row {
+  display: flex;
+  gap: 6px;
+  font-size: 14px;
+  margin-bottom: 3px;
+}
+
+.lead-detail-label {
+  font-weight: 600;
+  color: #7a7a7a;
+}
+
+.lead-detail-value {
+  font-weight: 600;
+  color: #2c2c2c;
+}
+
+/* Textarea */
+.new-lead-input {
+  width: 100%;
+  height: 80px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  padding: 10px;
+  font-size: 13px;
+  background: rgba(255, 255, 255, 0.6);
+  color: #2c2c2c;
+  margin-top: 10px;
+  resize: none;
+}
+
+/* Footer buttons */
+.new-lead-footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 14px;
+  gap: 8px;
+}
+.assign-modal-content {
+  width: 393px !important;
+  border: none !important;
+  border-radius: 16px !important;
+  background: linear-gradient(155.12deg, #F2BC4A 9.03%, #F9D78D 128.49%) !important;
+  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.1) !important;
+  padding: 22px 24px !important;
+  font-family: "Manrope", sans-serif !important;
+  color: #2c2c2c;
+}
+
+.new-lead-reject-btn {
+  flex: 1;
+  height: 44px;
+  background: transparent !important;
+  border: 1px solid #2c2c2c !important;
+  color: #2c2c2c !important;
+  font-weight: 600 !important;
+  border-radius: 10px !important;
+}
+
+.new-lead-accept-btn {
+  flex: 1;
+  height: 44px;
+  background: #2c2c2c !important;
+  border: none !important;
+  color: #fff !important;
+  font-weight: 600 !important;
+  border-radius: 10px !important;
+}
+
+.reigstered-by{
+  font-family: Manrope;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 15px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #262626;
+}
+/* === Lead Details Divider (perfect centered design) === */
+.lead-details-divider {
+  position: relative;
+  text-align: center;
+  font-weight: 700;
+  font-size: 14px;
+  color: #000;
+  margin: 14px 0;
+  font-family: "Manrope", sans-serif;
+}
+
+.lead-details-divider::before,
+.lead-details-divider::after {
+  content: "";
+  position: absolute;
+  top: 55%; /* places the line slightly below the text baseline */
+  width: 42%;
+  height: 1px;
+  background-color: #B8860B; /* gold line */
+  opacity: 0.9;
+}
+
+.lead-details-divider::before {
+  left: 0;
+}
+
+.lead-details-divider::after {
+  right: 0;
+}

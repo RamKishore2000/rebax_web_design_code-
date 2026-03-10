@@ -1,0 +1,262 @@
+/* PopularBuilder.css */
+
+/* Page */
+.pb-page {
+  display: flex;
+  min-height: 100vh;
+  background: #fafafa;
+  color: #0f172a;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto,
+    Helvetica, Arial;
+}
+
+/* Sidebar */
+.pb-sidebar {
+  width: 220px;
+  border-right: 1px solid #e5e7eb;
+  padding: 16px;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  background: #fff;
+}
+.pb-brand {
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-bottom: 18px;
+}
+.pb-side-link {
+  display: flex;
+  align-items: center;
+  padding: 10px 12px;
+  border-radius: 10px;
+  text-decoration: none;
+  color: #111827;
+}
+
+/* Topbar */
+.pb-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 20px;
+  border-bottom: 1px solid #e5e7eb;
+  background: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.pb-search-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #f6f7fb;
+  border: 1px solid #e5e7eb;
+  padding: 8px 12px;
+  border-radius: 12px;
+  min-width: 420px;
+}
+.pb-search-input {
+  outline: none;
+  border: none;
+  background: transparent;
+  width: 100%;
+  font-size: 14px;
+}
+.pb-topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.pb-icon-btn {
+  border: 1px solid #e5e7eb;
+  background: #fff;
+  border-radius: 10px;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+.pb-profile-chip {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid #e5e7eb;
+  background: #fff;
+  padding: 6px 10px;
+  border-radius: 999px;
+}
+.pb-profile-avatar {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.pb-profile-name {
+  font-size: 14px;
+}
+
+/* Content */
+.pb-content-wrap {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.pb-container-card {
+  margin: 20px;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 20px;
+}
+
+/* Header */
+.pb-header-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+.pb-header-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.pb-back-btn {
+  border: 1px solid #e5e7eb;
+  background: #fff;
+  border-radius: 10px;
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+.pb-page-title {
+  font-size: 20px;
+  font-weight: 700;
+  margin-top: 5px;
+}
+
+/* Filters */
+.pb-filters-row {
+  display: flex;
+  align-items: end;
+  gap: 12px;
+}
+.pb-filter-group {
+  display: grid;
+  gap: 6px;
+}
+.pb-label {
+  font-size: 12px;
+  color: #6b7280;
+}
+.pb-select {
+  min-width: 160px;
+  padding: 10px 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  background: #fff;
+}
+.pb-apply-btn {
+  background: #5863f8;
+  border: 1px solid #5863f8;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Cards */
+.pb-cards-grid {
+  margin-top: 10px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.pb-card {
+  display: grid;
+  grid-template-columns: 40px 1fr;
+  gap: 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 16px;
+  background: #fff;
+}
+.pb-card-left-col {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.pb-rank-circle {
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  border: 1px solid #e5e7eb;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  font-size: 13px;
+  background: #fff;
+}
+.pb-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.pb-card-title-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.pb-card-title {
+  font-weight: 700;
+}
+
+/* Like/Dislike */
+.pb-rating-div {
+  
+  font-size: smaller;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.pb-badge-icon {
+  width: 15px;
+  height: 15px;
+}
+.pb-rating-num {
+  font-weight: 500;
+  color: #f7a91c;
+  font-size: 13px;
+}
+
+/* Metrics */
+.pb-metrics-list {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.pb-metric-item {
+  display: grid;
+  grid-template-columns: 20px 1fr auto;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+}
+.pb-metric-icon {
+  width: 16px;
+  height: 16px;
+}
+.pb-metric-label {
+  color: #6b7280;
+}
+.pb-metric-value {
+  font-weight: 600;
+}

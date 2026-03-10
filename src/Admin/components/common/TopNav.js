@@ -1,0 +1,50 @@
+import React from "react";
+import "../../assets/styles/TopNav.css";
+import { ChevronDown } from "react-bootstrap-icons";
+import bell from "../../assets/img/topnotification.svg";
+import searchIcon from "../../assets/img/searchblack.svg";
+import filterIcon from "../../assets/img/topfilter.svg";
+import downarrow from "../../assets/img/downarrow.svg"
+import { useNavigate } from "react-router-dom";
+
+export default function TopNav() {
+
+  const navigate = useNavigate();
+  return (
+    <nav className="topnav1 navbar bg-white shadow-sm px-4 d-flex justify-content-between align-items-center">
+      {/* Search Bar */}
+      <div className="search-box d-flex align-items-center">
+        <img src={searchIcon} alt="search" className="search-icon" />
+        <input
+          type="text"
+          className="form-control search-input"
+          placeholder="Search leads, projects, tasks..."
+        />
+       
+      </div>
+
+      {/* Right Side */}
+      <div className="d-flex align-items-center gap-3">
+        {/* Notification */}
+        <div
+       onClick={() => navigate("/Notificationwebadmin")} cursor="pointer">
+          <img src={bell} alt="notification" width="48" height="48" />
+        </div>
+
+        {/* Profile */}
+        <div className="profile-pill d-flex align-items-center"  onClick={() => navigate("/adminprofile")} cursor="pointer">
+          <img
+            src="https://i.pravatar.cc/40"
+            alt="profile"
+            className="me-2"
+            width="33"
+            height="33"
+            style={{borderRadius:"8px"}}
+          />
+          <span className="profile-name">Murali Krishna</span>
+          <img src={downarrow} className="ms-2 " size={20} />
+        </div>
+      </div>
+    </nav>
+  );
+}

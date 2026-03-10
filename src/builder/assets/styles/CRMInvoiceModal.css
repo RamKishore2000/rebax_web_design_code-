@@ -1,0 +1,140 @@
+.custom-invoice-modal {
+  max-width: 863px !important;
+  width: 863px !important;
+  margin: 0 auto !important;
+  top: 30px;
+}
+
+.invoice-modal-wrapper {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+}
+
+
+
+.invoice-title {
+  font-family: Poppins;
+  font-weight: 500;
+  font-size: 20px;
+  color: #000;
+  margin: 0;
+}
+
+.invoice-close-btn {
+  background: none;
+  border: none;
+}
+
+.invoice-body {
+  padding: 0 28px;
+  overflow-y: auto;
+  scrollbar-width: none;
+}
+
+.invoice-body::-webkit-scrollbar {
+  display: none;
+}
+
+.invoice-input {
+  height: 48px;
+  border-radius: 8px !important;
+  border: 1px solid #E2E4E9 !important;
+  font-size: 14px;
+}
+
+.invoice-dropdown-icon {
+  position: absolute;
+  right: 18px;
+  top: 18px;
+  width: 16px;
+  height: 16px;
+  pointer-events: none;
+}
+
+.invoice-footer.non-sticky {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 16px;
+  border-top: 1px solid #eee;
+  margin-top: 16px;
+}
+.invoice-btn-save {
+  
+  width: 100%;
+height: 50px;
+
+opacity: 1;
+border-radius: 10px;
+border-width: 1px;
+gap: 8px;
+padding-top: 14px;
+padding-right: 28px;
+padding-bottom: 14px;
+padding-left: 28px;
+border: 1px solid #6F70FA;
+background: #fff;
+
+}
+
+.invoice-btn-send {
+  
+width: 100%;
+height: 50px;
+opacity: 1;
+border-radius: 10px;
+gap: 8px;
+padding-top: 14px;
+padding-right: 28px;
+padding-bottom: 14px;
+padding-left: 28px;
+background: #6F70FA;
+border: none;
+
+}
+
+
+.invoice-btn-savetext{
+       display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Manrope;
+font-weight: 700;
+font-style: Bold;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #6F70FA;
+}
+.invoice-btn-sendtext{
+       display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Manrope;
+font-weight: 700;
+font-style: Bold;
+font-size: 16px;
+
+line-height: 100%;
+letter-spacing: 0%;
+color: #FFFFFF;
+}
+.invoice-btn-save:disabled {
+  border: 1px solid #434343 !important;
+  background: #fff !important;
+}
+
+/* ✅ Disabled Save Button Text */
+.invoice-btn-save:disabled .invoice-btn-savetext {
+  color: #434343 !important;
+}
+
+.invoice-btn-send:disabled {
+  background: #5F5F5F !important;
+  color: #434343 !important;
+}
+
+

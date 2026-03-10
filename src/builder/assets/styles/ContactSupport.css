@@ -1,0 +1,134 @@
+.chat-box {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  height: 75vh;
+  padding: 16px;
+}
+
+.chat-messages {
+  flex: 1; /* take up available space */
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  overflow-y: auto;
+  padding-right: 6px; /* so text doesn't touch the hidden scrollbar */
+  margin-bottom: 12px; /* spacing before input */
+}
+
+/* Hide scrollbar for Chrome, Safari, Edge */
+.chat-messages::-webkit-scrollbar {
+  width: 0px;
+  background: transparent;
+}
+
+/* Hide scrollbar for Firefox */
+.chat-messages {
+  scrollbar-width: none;
+}
+
+.message-row {
+  display: flex;
+  margin-bottom: 16px;
+}
+
+.message-row.user-msg {
+  justify-content: flex-end;
+}
+
+.message-row.support-msg {
+  justify-content: flex-start;
+}
+
+.chat-avatar {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+/* Support bubble */
+.support-bubble {
+  max-width: 70%; /* auto width, fits content */
+  padding: 16px;
+  border-radius: 12px;
+  border: 1px solid #EFEFEF;
+  background: #fff;
+  box-shadow: 0px 0px 16px 0px #00000008;
+}
+
+.support-bubble p {
+  font-family: "Helvetica Neue", sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 18px;
+  color: #000000E5;
+  margin: 0;
+}
+
+/* User bubble */
+.user-bubble {
+  max-width: 60%; /* auto width, fits content */
+  padding: 16px;
+  border-radius: 10px;
+  border: 1px solid #E0E3FF;
+  background: #EBEDFD;
+  box-shadow: 0px 0px 16px 0px #00000008;
+}
+
+.user-bubble p {
+  font-family: "Helvetica Neue", sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 18px;
+  color: #000000E5;
+  margin: 0;
+}
+
+/* Input */
+.chat-input {
+  display: flex;
+  gap: 10px;
+ 
+
+}
+
+.chat-input input {
+  border-radius: 20px;
+  padding: 10px 14px;
+  font-size: 14px;
+  flex: 1; /* stretch input bar */
+   height: 62px;
+  background: #1C1C1C0A;
+  border: 1px solid #00000008
+}
+
+
+.btn-send {
+ background: transparent;
+ border: none;
+
+}
+.btn-send img {
+  width: 47px;
+  height: 47px;
+}
+
+.chat-inputbox {
+  padding: 10px; /* smaller than p-3 */
+  background: linear-gradient(
+      0deg,
+      rgba(255, 255, 255, 0.3),
+      rgba(255, 255, 255, 0.3)
+    ),
+    linear-gradient(
+      270deg,
+      rgba(99, 123, 240, 0.02) 7.99%,
+      rgba(99, 123, 240, 0.045) 50%,
+      rgba(99, 123, 240, 0.07) 92.01%
+    );
+  border-radius: 10px;
+}
+

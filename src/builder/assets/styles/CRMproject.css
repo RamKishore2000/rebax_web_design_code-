@@ -1,0 +1,506 @@
+/* === CRMOpenLead Styles === */
+.crm-openlead-layout {
+  position: relative;
+}
+
+.crm-tab4.active {
+  background: #1E1E2D;
+  color: #ffffff;
+}
+.crm-tab4{
+ margin-left: "10px";
+}
+.crm-tab4 {
+border: 1px solid #E2E4E9;
+  background: transparent;
+  font-family: Poppins;
+  font-weight: 400;
+  font-size: 16px;
+  border-radius: 24px;
+  width: 50%;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #999999;
+  cursor: pointer;
+  transition: 0.2s;
+  margin-left: "10px";
+}
+
+.crm-openlead-container {
+  background-color: #fff;
+  border-radius: 12px;
+}
+
+/* --- Header --- */
+.crm-openlead-header img {
+  cursor: pointer;
+}
+.crm-openlead-back {
+  margin-right: 10px;
+}
+.crm-openlead-logo {
+  margin-right: 10px;
+  width: 36px;
+  height: 36px;
+}
+.crm-openlead-projecttext {
+  margin: 0;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+/* --- Banner and Thumbs --- */
+.crm-openlead-banner {
+  width: 100%;
+  height: 350px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+.crm-openlead-thumbs img {
+  width: 24%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* --- Commission --- */
+.crm-openlead-commission {
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  background: #fff;
+}
+.crm-openlead-commission-label {
+  font-size: 15px;
+  font-weight: 500;
+  color: #808080;
+}
+.crm-openlead-commission-value {
+  font-size: 14px;
+  font-weight: 600;
+  color: #262626;
+}
+.crm-openlead-viewterms {
+  font-size: 12px;
+  font-weight: 600;
+  color: #6F70FA;
+  margin-right: 5px;
+}
+
+/* --- Sections --- */
+.crm-openlead-section {
+  margin-bottom: 20px;
+}
+.crm-openlead-title {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
+  color: #111827;
+}
+.crm-openlead-desc {
+  margin-top: 8px;
+  font-size: 14px;
+  color: #6b7280;
+  line-height: 1.5;
+}
+
+/* --- Subtitles & USP Grid --- */
+.crm-openlead-subtitle {
+  font-size: 18px;
+  font-weight: 800;
+  color: #000;
+  margin-bottom: 10px;
+}
+.crm-openlead-uspgrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+.crm-openlead-usp {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 15px;
+  background: #fff;
+}
+.crm-openlead-usp p {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+}
+.crm-openlead-usp span {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: #808080;
+}
+/* USP Color Variants */
+.crm-openlead-usp.green { background: #3BBB001A; color: #3BBB00; }
+.crm-openlead-usp.blue { background: #4995FF1A; color: #4995FF; }
+.crm-openlead-usp.teal { background: #09FFC61A; color: #008364; }
+.crm-openlead-usp.violet { background: #9747FF1A; color: #9747FF; }
+.crm-openlead-usp.pink { background: #FF097C1A; color: #FF097C; }
+.crm-openlead-usp.orange { background: #FB64001A; color: #FB6400; }
+
+/* --- Property Specification --- */
+.crm-openlead-propspec {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+}
+.crm-openlead-propspec-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 15px;
+  background: #fff;
+}
+.crm-openlead-propspec-card p:first-child {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+  color: #343434;
+}
+.crm-openlead-propspec-card p:last-child {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 500;
+  color: #808080;
+}
+
+/* --- Pricing Grid --- */
+.crm-openlead-pricegrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+}
+.crm-openlead-pricecard {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 15px;
+  background: #fff;
+}
+.crm-openlead-pricecard p:first-child {
+  font-size: 20px;
+  font-weight: 600;
+  color: #343434;
+  margin: 0;
+}
+.crm-openlead-pricecard p:last-child {
+  font-size: 14px;
+  font-weight: 500;
+  color: #808080;
+  margin: 0;
+}
+
+/* --- Floor Plan Tabs --- */
+.crm-openlead-tabs {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.crm-openlead-tab {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 10px 18px;
+  background: #fff;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+}
+.crm-openlead-tab.active {
+  background: #000;
+  color: #fff;
+}
+
+/* --- Amenity Chips --- */
+.crm-openlead-amenities {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  background: #f9f9f9;
+  padding: 16px;
+}
+.crm-openlead-amenity {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.crm-openlead-amenity img {
+  width: 25px;
+  height: 25px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+}
+.crm-openlead-amenity span {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* --- Location Map --- */
+.crm-openlead-location-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 10px;
+  width: 350px;
+  background: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.crm-openlead-location-card span {
+  font-size: 16px;
+  font-weight: 600;
+  color: #262626;
+}
+.crm-openlead-map {
+  width: 100%;
+  height: 200px;
+}
+.crm-openlead-locationtext {
+  font-size: 14px;
+  color: #555;
+  margin-top: 8px;
+}
+
+/* --- Downloads --- */
+.crm-openlead-downloads {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background: #fff;
+  padding: 10px;
+}
+.crm-openlead-download-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+  border-radius: 8px;
+}
+.crm-openlead-download-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.crm-openlead-download-iconbox {
+  padding: 5px;
+  border-radius: 5px;
+}
+.crm-openlead-download-iconbox.pdf { background: #FF000026; }
+.crm-openlead-download-iconbox.zip { background: #4F92FF26; }
+.crm-openlead-download-iconbox.xls { background: #55D24C26; }
+
+.crm-openlead-download-left img {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+}
+.crm-openlead-download-text span:first-child {
+  font-size: 16px;
+  font-weight: 600;
+}
+.crm-openlead-download-text span:last-child {
+  font-size: 14px;
+  color: #555;
+}
+.crm-openlead-download-right img {
+  width: 50px;
+  height: 50px;
+  border-radius: 8px;
+}
+
+/* --- Responsive --- */
+@media (max-width: 991px) {
+  .crm-openlead-body { left: 0; top: 60px; }
+  .crm-openlead-uspgrid,
+  .crm-openlead-propspec,
+  .crm-openlead-pricegrid {
+    grid-template-columns: 1fr;
+  }
+  .crm-openlead-thumbs img { width: 48%; }
+}
+
+.crm-tabs1 {
+ 
+  width: 350px;
+  height: 46px;
+  padding: 4px;
+  display: flex;
+  justify-content: space-between;
+ 
+}
+.crm-tab.active1 {
+  background: #6F70FA;
+  color: #ffffff;
+}
+/* --- Location Section --- */
+.crm-openlead-location-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background: #fff;
+  padding: 10px;
+}
+
+.crm-openlead-location-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.crm-openlead-location-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #262626;
+}
+
+.crm-openlead-shareicon {
+  font-size: 18px;
+  color: #555;
+  cursor: pointer;
+}
+
+.crm-openlead-map-container {
+  width: 100%;
+  height: 250px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.crm-openlead-location-footer {
+  margin-top: 8px;
+}
+
+.crm-openlead-location-footer span {
+  font-size: 14px;
+  color: #555;
+}
+.project-detail-labels{
+  width: 65px !important;
+  font-family: Manrope;
+font-weight: 500;
+font-style: Medium;
+font-size: 12px;
+line-height: 14px;
+letter-spacing: 0px;
+text-align: center;
+color: #808080;
+}
+.agent-commission{
+  font-family: Manrope;
+font-weight: 500;
+font-style: Medium;
+font-size: 15px;
+
+line-height: 12px;
+letter-spacing: 0px;
+color: #808080;
+}
+.agent-commission-value{
+font-family: Manrope;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 14px;
+line-height: 12px;
+letter-spacing: 0px;
+color: #262626;
+
+}
+.project-overview-label{
+  font-family: Poppins;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 18px;
+line-height: 12px;
+letter-spacing: 0px;
+color: #000000;
+}
+.project-overview-text{
+  font-family: Manrope;
+font-weight: 500;
+font-style: Medium;
+font-size: 15px;
+line-height: 20px;
+letter-spacing: 1px;
+color: #808080;
+}
+.project-specification-card {
+  height: 80px !important;
+  
+  border-radius: 12px;
+  border: 1px solid #E2E4E9;
+  display: flex;
+  flex-direction: column; /* stack label and type vertically */
+  justify-content: center; /* center vertically */
+  align-items: center; /* center horizontally */
+  text-align: center; /* ensure text alignment */
+}
+
+.project-specification-label {
+  font-family: Manrope;
+  font-weight: 600;
+  font-size: 20px;
+  color: #343434;
+  margin: 0; /* remove default spacing */
+}
+
+.project-specification-type {
+  font-family: Manrope;
+  font-weight: 500;
+  font-size: 14px;
+  color: #808080;
+  margin: 4px 0 0 0; /* small gap below label */
+}
+.floor-plan-label{
+  font-family: Manrope;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 13px;
+line-height: 16px;
+letter-spacing: 0px;
+color: #000000;
+}
+.floor-plan-values{
+  font-family: Manrope;
+font-weight: 500;
+font-style: Medium;
+font-size: 13px;
+line-height: 16px;
+letter-spacing: 0px;
+color: #808080;
+}
+.crm-openlead-location-section1 {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  border: 1px solid #E2E4E9;
+  border-radius: 16px;
+  background: #fff;
+  padding: 10px;
+}
+.project-detail-header{
+  font-family: Manrope;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 18px;
+line-height: 12px;
+letter-spacing: 0px;
+color: #000000;
+}
+.project-detail-name{
+  font-family: Manrope;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 14px;
+line-height: 12px;
+letter-spacing: 0px;
+color: #808080;
+}

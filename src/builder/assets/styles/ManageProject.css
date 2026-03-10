@@ -1,0 +1,290 @@
+/* ManageProject.css - Final */
+
+/* Container */
+.total-project-card{
+  border: 1px solid #E2E4E9 ;
+
+
+opacity: 1;
+border-radius: 16px;
+border-width: 1px;
+
+}
+.manage-projects-container {
+  padding: 24px;
+  background: #fafbfb;
+}
+
+/* Filter tabs */
+.filter-tabs {
+  display: flex;
+  gap: 10px;
+}
+.filter-tabs button {
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: 1px solid #e6e6e9;
+  background: #fff;
+  cursor: pointer;
+}
+.filter-tabs button.active {
+  background: #6c5ce7;
+  color: #fff;
+  border: none;
+}
+
+/* Projects grid */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(286px, 1fr));
+  gap: 17px; /* exact spacing */
+  align-items: start;
+}
+
+/* Project card */
+.project-card {
+  width: 286px;
+  height: 266px;
+  background: transparent;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transform: rotate(0deg);
+  opacity: 1;
+}
+
+/* Image */
+.project-mainimage {
+  width: 286px;
+  height: 175px;
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
+  opacity: 1;
+}
+
+/* Info section */
+.project-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding-top: 4px;
+}
+
+/* Title */
+.project-mainname {
+  font-family: Manrope;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 12px;
+  color: #000000;
+  margin-top: 6px;
+}
+
+/* Location */
+.project-mainlocation {
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-family: Manrope;
+  font-weight: 500;
+  font-size: 11px;
+  line-height: 12px;
+  color: #565656;
+  margin-top: 6px;
+}
+
+/* Date + menu row */
+.project-info .bottom-row,
+.d-flex.justify-content-between.align-items-center {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 6px;
+}
+
+/* Date */
+.project-maindate {
+  font-family: Manrope;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 100%;
+  color: #7a7a7a;
+}
+
+/* Menu wrapper */
+.menu-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.menu-btn {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+  cursor: pointer;
+  display: inline-block;
+}
+
+/* Popup menu */
+.menu-popup {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 8px); /* opens ABOVE */
+  min-width: 180px;
+  background: #111827;
+  color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.12);
+  z-index: 30;
+  padding: 6px 0;
+}
+.menu-popup .menu-item {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  width: 100%;
+  padding: 10px 12px;
+  border: 0;
+  background: transparent;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.menu-item:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.menu-popup .menu-item img {
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+}
+.menu-popup .menu-item.danger {
+  color: #ff4d4f;
+}
+
+/* Add Project card */
+.project-card.add-project {
+  width: 286px;
+  height: 266px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px dashed #d1d5db;
+  border-radius: 12px;
+  color: #374151;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.project-card.deactive {
+  opacity: 0.6;
+  pointer-events: auto; /* allow interactions for the menu */
+  position: relative;
+}
+
+.project-card.deactive .menu-popup {
+  opacity: 1 !important; /* menu fully visible */
+  pointer-events: auto;
+  position: absolute;
+  z-index: 9999; /* keep on top */
+}
+
+
+.project-card.deactive a,
+.project-card.deactive .project-mainimage {
+  pointer-events: none;
+  cursor: not-allowed;
+}
+
+
+
+
+/* Responsive */
+@media (max-width: 980px) {
+  .projects-grid {
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  }
+  .project-card,
+  .project-card.add-project {
+    width: 100%;
+    height: auto;
+  }
+  .project-mainimage {
+    height: 140px;
+    width: 100%;
+  }
+}
+/* Wrapper to hold the floating button */
+.add-project-wrapper {
+  position: fixed;
+  bottom: 30px;   /* distance from bottom */
+  right: 30px;    /* distance from right */
+  z-index: 1000;  /* keep above other content */
+}
+
+/* Floating button style */
+.add-project-floating {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 58px;
+  background: #262626;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 0 24px;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* Optional hover effect */
+.add-project-floating:hover {
+  background: #000;
+  transform: translateY(-3px);
+}
+.project-image-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+
+
+/* Overlay when project is deactivated */
+.project-overlay {
+  position: absolute;
+    display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  top: 0;
+  left: 0;
+width: 100%;
+height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  border-radius: 12px;
+ 
+  padding-top: 10px;
+}
+
+.overlay-text {
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(255, 0, 0, 0.8);
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+

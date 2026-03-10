@@ -1,0 +1,82 @@
+/* prefix: pps- (Popular Property Specs) */
+
+.pps-page {
+  min-height: 100vh;
+  background: #fafafa;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+}
+
+.pps-content-wrap { display: flex; flex-direction: column; min-width: 0; }
+
+.pps-container-card { border-radius: 12px; border: 1px solid #eceff3; }
+
+/* header */
+.pps-back-btn {
+              
+       height: 37px;
+    font-size: 35px;
+    margin-bottom: 30px;
+    margin-right: -11px;
+
+}
+.pps-page-title { font-size: 20px; font-weight: 700; margin: 0; }
+.pps-label { font-size: 12px; color: #6b7280; margin-bottom: 4px; }
+.pps-select { min-width: 160px; padding: 6px 10px; border-radius: 8px; border: 1px solid #e6e9ee; }
+.pps-apply-btn { padding: 8px 14px; border-radius: 8px; }
+
+/* grid */
+.pps-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 12px;
+}
+
+/* card */
+.pps-item-card { border-radius: 10px; border: 1px solid #eceff3; background: #fff; }
+.pps-item-body { padding: 14px; }
+
+/* rank */
+.pps-rank {
+  width: 34px; height: 34px;
+  border-radius: 999px;
+  border: 1px solid #e6e9ee;
+  display: grid; place-items:center;
+  font-weight: 600; color: #111827;
+  margin-right: 12px;
+}
+
+/* title */
+.pps-title { font-size: 14px; font-weight: 600; color: #111827; display:flex; align-items:center; }
+.pps-type { font-weight: 500; }
+.pps-type-name { font-weight: 500; margin-left: 4px; }
+.pps-type-icon { width: 18px; height: 18px; object-fit: contain; margin-left: 6px; }
+
+/* divider */
+.pps-borderline { border-bottom: 1px solid #e9eef3; margin: 8px 0 10px; }
+
+/* meta grid */
+.pps-meta-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 16px;
+  margin: 0; padding: 0;
+  list-style: none;
+}
+.pps-meta-cell {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.pps-meta-left { display:flex; align-items:center; gap:8px; min-width:0; }
+.pps-meta-icon { width: 16px; height: 16px; }
+.pps-meta-text { font-size: 10px; color: #6b7280; }
+.pps-meta-value { font-weight: 700; color: #6F70FA; font-size: 13px; white-space: nowrap; }
+.pps-link { color: #3b82f6; text-decoration: underline; cursor: pointer; font-size: 10px; }
+
+/* responsive */
+@media (max-width: 991px) {
+  .pps-grid { grid-template-columns: 1fr; }
+  .pps-select { min-width: 140px; }
+}

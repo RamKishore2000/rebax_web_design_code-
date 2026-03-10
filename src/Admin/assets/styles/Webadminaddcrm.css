@@ -1,0 +1,1141 @@
+/* CRM Add Page - Unique Styles */
+
+/* Main Wrapper */
+.crm-addpage-wrapper {
+  padding: 2rem;
+  background: #fafafa;
+  min-height: 100vh;
+}
+
+/* Header Section */
+.crm-addpage-main-title {
+  font-family: Poppins, sans-serif;
+  font-weight: 600;
+  font-size: 24px;
+  color: #1E1E2D;
+}
+
+.crm-addpage-total-users {
+  font-family: Poppins, sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  color: #4D4D4D;
+}
+
+.crm-addpage-filter-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  background: #fff;
+  border: 1px solid #E5E7EB;
+  border-radius: 8px;
+  font-family: Poppins, sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  color: #4D4D4D;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.crm-addpage-filter-button:hover {
+  background: #F9FAFB;
+  border-color: #D1D5DB;
+}
+
+/* Cards List Container */
+.crm-addpage-cards-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 80px;
+}
+
+/* Single Card */
+.crm-addpage-single-card {
+  background: #fff;
+  border: 1px solid #E5E7EB;
+  border-radius: 12px;
+  padding: 20px;
+  transition: all 0.3s ease;
+}
+
+.crm-addpage-single-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Card Top Section */
+.crm-addpage-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.crm-addpage-company-details {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+}
+
+.crm-addpage-name-badge-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.crm-addpage-company-title {
+    font-family: Poppins, sans-serif;
+    font-weight: 500;
+    font-size: 14px;
+    color: #000000;
+    min-width: 150px;
+    width: 150px;
+}
+
+.crm-addpage-join-date {
+  font-family: Poppins, sans-serif;
+  font-weight: 400;
+  font-size: 13px;
+  color: #9CA3AF;
+}
+
+.crm-addpage-actions-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Status Badges */
+.crm-addpage-badge {
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-family: Poppins, sans-serif;
+  font-weight: 500;
+  font-size: 13px;
+}
+
+.crm-addpage-badge-success {
+    background: rgba(113, 192, 77, 0.1);
+    color: #71C04D;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.crm-addpage-badge-danger {
+    background: rgba(244, 67, 54, 0.1);
+    color: #FF3223;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.crm-addpage-badge-info {
+    color: #4F92FF;
+    font-size: 12px;
+    font-weight: 600;
+    background: rgba(79, 146, 255, 0.1);
+}
+
+/* Call Button */
+.crm-addpage-call-button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 20px;
+  background: #4F92FF;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-family: Poppins, sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.crm-addpage-call-button:hover {
+  background: #4F46E5;
+}
+
+/* Dropdown Icon */
+.crm-addpage-dropdown-icon {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Expandable Content */
+.crm-addpage-expand-content {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid #F3F4F6;
+  animation: crm-addpage-slidedown 0.3s ease;
+}
+
+@keyframes crm-addpage-slidedown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* User Info Box */
+.crm-addpage-user-info-box {
+  
+  padding: 16px;
+  margin-bottom: 20px;
+}
+.crm-border-1{
+    border: 1px solid #FFFFFF;
+    border-radius: 16px;
+    padding: 20px;
+}
+
+.crm-addpage-info-line {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+  font-family: Poppins, sans-serif;
+  font-size: 14px;
+}
+
+.crm-addpage-info-line:last-child {
+  margin-bottom: 0;
+}
+
+.crm-addpage-info-key {
+  color: #6B7280;
+  font-weight: 400;
+  min-width: 120px;
+}
+
+.crm-addpage-info-val {
+  color: #1F2937;
+  font-weight: 500;
+}
+
+/* Premium Package Box */
+.crm-addpage-premium-box {
+  
+  padding: 16px;
+  margin-bottom: 20px;
+}
+
+.crm-addpage-premium-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.crm-addpage-premium-label {
+  font-family: Poppins, sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  color: #1F2937;
+}
+
+.crm-addpage-premium-status {
+  font-family: Poppins, sans-serif;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+
+
+.crm-addpage-status-on {
+  color: #4BB61A;
+}
+
+.crm-addpage-status-off {
+  color: #6B7280;
+}
+
+.crm-addpage-premium-duration {
+  font-family: Poppins, sans-serif;
+  font-weight: 400;
+  font-size: 13px;
+  color: #6B7280;
+}
+
+/* Extend Package Area */
+.crm-addpage-extend-area {
+  margin-bottom: 20px;
+}
+
+.crm-addpage-extend-select {
+  margin-bottom: 16px;
+}
+
+.crm-addpage-select-field {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #E5E7EB;
+  border-radius: 8px;
+  font-family: Poppins, sans-serif;
+  font-size: 14px;
+  color: #4B5563;
+  background: #fff;
+  cursor: pointer;
+}
+
+.crm-addpage-select-field:focus {
+  outline: none;
+  border-color: #6366F1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+}
+
+.crm-addpage-months-text {
+  font-family: Poppins, sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  color: #4B5563;
+  margin-bottom: 12px;
+}
+
+/* Months Controls */
+.crm-addpage-months-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.crm-addpage-month-decrease,
+.crm-addpage-month-increase {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  border: none;
+  font-size: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.crm-addpage-month-decrease {
+  background: #6366F1;
+  color: #fff;
+}
+
+.crm-addpage-month-decrease:hover {
+  background: #4F46E5;
+}
+
+.crm-addpage-month-increase {
+  background: #6366F1;
+  color: #fff;
+}
+
+.crm-addpage-month-increase:hover {
+  background: #4F46E5;
+}
+
+.crm-addpage-month-display {
+  width: 60px;
+  text-align: center;
+  font-family: Poppins, sans-serif;
+  font-weight: 600;
+  font-size: 18px;
+  color: #1F2937;
+}
+
+.crm-addpage-apply-button {
+  flex: 0.2;
+  padding: 10px 24px;
+  background: #6366F1;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-family: Poppins, sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.crm-addpage-apply-button-1{
+   flex: 1;
+  padding: 10px 24px;
+  background: #6366F1;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-family: Poppins, sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease; 
+}
+
+.crm-addpage-apply-button:hover {
+  background: #4F46E5;
+}
+
+/* Credits Area */
+.crm-addpage-credits-area {
+    margin-bottom: 24px;
+    background: rgba(111, 112, 250, 0.1);
+    padding: 18px;
+    border-radius: 6px;
+}
+
+.crm-addpage-credits-heading {
+  font-family: Poppins, sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  color: #4B5563;
+  margin-bottom: 12px;
+}
+
+.crm-addpage-credits-controls {
+  display: flex;
+  gap: 12px;
+}
+
+.crm-addpage-credits-field {
+  flex: 1;
+  padding: 12px 16px;
+  border: 1px solid #E5E7EB;
+  border-radius: 8px;
+  font-family: Poppins, sans-serif;
+  font-size: 14px;
+  color: #1F2937;
+}
+
+.crm-addpage-credits-field:focus {
+  outline: none;
+  border-color: #6366F1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+}
+
+/* Manage Users Section */
+.crm-addpage-manage-section {
+ 
+ 
+  padding: 20px;
+}
+
+.crm-addpage-manage-heading {
+  font-family: Poppins, sans-serif;
+  font-weight: 500;
+  font-size: 15px;
+  color: #262626;
+  margin-bottom: 16px;
+}
+/* .crm-addpage-manage-tabs-border{
+    border: none;
+    width: 45%;
+    background: #F6F8FA;
+    border-radius: 40px;
+    padding-bottom: 15px;
+    height: 50px;
+    padding-top: 4px;
+    padding-left: 4px;
+
+} */
+
+/* Manage Tabs */
+.crm-addpage-manage-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+  background: #F3F4F6;
+  padding: 6px;
+  border-radius: 50px;
+  width: fit-content;
+}
+
+.crm-addpage-manage-tab {
+  padding: 12px 24px;
+  background: transparent;
+  border: none;
+  border-radius: 50px;
+  font-family: Poppins, sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  color: #6B7280;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.crm-addpage-tab-selected {
+  background: #1F2937 !important;
+  color: #fff !important;
+}
+
+.crm-addpage-manage-tab:hover:not(.crm-addpage-tab-selected) {
+  background: #E5E7EB;
+}
+
+/* Add Manager Link */
+.crm-addpage-add-manager-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  background: transparent;
+  border: none;
+  border-radius: 8px;
+  font-family: Poppins, sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  color: #6F70FA;
+  cursor: pointer;
+  margin-bottom: -30px;
+  margin-top: 60px;
+  transition: all 0.2s ease;
+}
+
+.crm-addpage-add-manager-link:hover {
+  background: #F0F9FF;
+}
+
+/* Managers List */
+.crm-addpage-managers-list {
+  margin-bottom: 20px;
+}
+
+.crm-addpage-no-users-warning {
+  font-family: Poppins, sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  color: #FF3B3B;
+  margin-bottom: 12px;
+  text-align: right;
+}
+
+/* Manager Row */
+.crm-addpage-manager-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  background: #fff;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  transition: all 0.2s ease;
+}
+
+.crm-addpage-manager-row:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.crm-addpage-manager-profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.crm-addpage-manager-pic {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.crm-addpage-manager-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.crm-addpage-manager-name {
+  font-family: Poppins, sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  color: #1F2937;
+}
+
+.crm-addpage-manager-place {
+  font-family: Poppins, sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  color: #9CA3AF;
+}
+
+.crm-addpage-manager-actions {
+  display: flex;
+  gap: 8px;
+}
+
+/* Edit Button */
+.crm-addpage-edit-button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  background: transparent;
+  border: 1px solid #6366F1;
+  border-radius: 6px;
+  font-family: Poppins, sans-serif;
+  font-weight: 500;
+  font-size: 13px;
+  color: #6366F1;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.crm-addpage-edit-button:hover {
+  background: #EEF2FF;
+}
+
+/* Delete Button */
+.crm-addpage-delete-button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  background: transparent;
+  border: 1px solid #EF4444;
+  border-radius: 6px;
+  font-family: Poppins, sans-serif;
+  font-weight: 500;
+  font-size: 13px;
+  color: #EF4444;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.crm-addpage-delete-button:hover {
+  background: #FEF2F2;
+}
+
+/* Final Buttons */
+.crm-addpage-final-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.crm-addpage-profile-button,
+.crm-addpage-access-button {
+  flex: 1;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  font-family: Poppins, sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.crm-addpage-profile-button {
+  background: #fff;
+  color: #1F2937;
+  border: 1px solid #000000;
+}
+
+.crm-addpage-profile-button:hover {
+  background: #F9FAFB;
+}
+
+.crm-addpage-access-button {
+  background: #1F2937;
+  color: #fff;
+}
+
+.crm-addpage-access-button:hover {
+  background: #111827;
+}
+
+/* Floating Add Button */
+.crm-addpage-floating-add {
+  position: fixed;
+  bottom: 40px;
+  right: 40px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 24px;
+  background: #1F2937;
+  color: #fff;
+  border: none;
+  border-radius: 50px;
+  font-family: Poppins, sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+  z-index: 1000;
+}
+
+.crm-addpage-floating-add:hover {
+  background: #111827;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.2);
+}
+
+/* Modal Styles */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+  animation: fadeIn 0.2s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.modal-content {
+  background: #fff;
+  border-radius: 16px;
+  width: 90%;
+  max-width: 500px;
+  max-height: 90vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  animation: slideUp 0.3s ease;
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 24px;
+  border-bottom: 1px solid #E5E7EB;
+}
+
+.modal-title {
+    font-family: Poppins, sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+    color: #171717;
+    margin: 0
+}
+
+.modal-close {
+  background: transparent;
+  border: none;
+  font-size: 28px;
+  color: #6B7280;
+  cursor: pointer;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.modal-close:hover {
+  background: #F3F4F6;
+  color: #1F2937;
+}
+
+.modal-body {
+  padding: 24px;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.modal-body::-webkit-scrollbar {
+  width: 6px;
+}
+
+.modal-body::-webkit-scrollbar-track {
+  background: #F3F4F6;
+  border-radius: 3px;
+}
+
+.modal-body::-webkit-scrollbar-thumb {
+  background: #D1D5DB;
+  border-radius: 3px;
+}
+
+.modal-body::-webkit-scrollbar-thumb:hover {
+  background: #9CA3AF;
+}
+
+.modal-footer {
+  display: flex;
+  gap: 12px;
+  padding: 20px 24px;
+  border-top: 1px solid #E5E7EB;
+}
+
+/* Form Elements */
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-label {
+  display: block;
+  font-family: Poppins, sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  color: #000000;
+  margin-bottom: 8px;
+}
+
+.form-control {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #E5E7EB;
+  border-radius: 8px;
+  font-family: Poppins, sans-serif;
+  font-size: 14px;
+  color: #1F2937;
+  background: #fff;
+  transition: all 0.2s ease;
+}
+
+select.form-control {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg width='12' height='8' viewBox='0 0 12 8' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1.5L6 6.5L11 1.5' stroke='%236B7280' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 16px center;
+  padding-right: 40px;
+  cursor: pointer;
+}
+
+.form-control:focus {
+  outline: none;
+  border-color: #6366F1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+}
+
+.form-control::placeholder {
+  color: #9CA3AF;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.date-range-group {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.input-with-button {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-with-button .form-control {
+  flex: 1;
+  padding-right: 110px;
+}
+
+.btn-otp, .btn-verify {
+  position: absolute;
+  right: 8px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  font-family: Poppins, sans-serif;
+  font-weight: 600;
+  font-size: 13px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.2s ease;
+}
+
+.btn-otp {
+    background: #2F78EE;
+    color: #fff;
+}
+
+.btn-otp:hover {
+  background: #4F46E5;
+}
+
+.btn-verify {
+  background: #27A376;
+  color: #fff;
+}
+
+.btn-verify:hover {
+  background: #059669;
+}
+
+.toggle-group {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.toggle-switch {
+  position: relative;
+  display: inline-block;
+  width: 50px;
+  height: 28px;
+}
+
+.toggle-switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.toggle-slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #D1D5DB;
+  transition: 0.3s;
+  border-radius: 34px;
+}
+
+.toggle-slider:before {
+  position: absolute;
+  content: "";
+  height: 20px;
+  width: 20px;
+  left: 4px;
+  bottom: 4px;
+  background-color: white;
+  transition: 0.3s;
+  border-radius: 50%;
+}
+
+.toggle-switch input:checked + .toggle-slider {
+  background-color: #6366F1;
+}
+
+.toggle-switch input:checked + .toggle-slider:before {
+  transform: translateX(22px);
+}
+
+/* Modal Buttons */
+.btn-primary, .btn-secondary {
+  flex: 1;
+  padding: 14px 24px;
+  border: none;
+  border-radius: 8px;
+  font-family: Poppins, sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-primary {
+  background: #6F70FA;
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: #4F46E5;
+}
+
+.btn-secondary {
+  background: #fff;
+  color: #6F70FA;
+  border: 1px solid #6F70FA;
+}
+
+.btn-secondary:hover {
+  background: #F9FAFB;
+  border-color: #D1D5DB;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .crm-addpage-card-top {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .crm-addpage-actions-row {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .crm-addpage-months-controls {
+    flex-wrap: wrap;
+  }
+
+  .crm-addpage-manager-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .crm-addpage-manager-actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+
+  .crm-addpage-final-buttons {
+    flex-direction: column;
+  }
+
+  .modal-content {
+    width: 95%;
+    max-height: 95vh;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .date-range-group {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ========================= */
+/* DATE PICKER MODAL STYLES */
+/* ========================= */
+
+/* DatePickerModal Styles */
+.crm-datepicker-fullscreen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.3);
+  z-index: 4999;
+}
+
+.crm-datepicker-overlay {
+  position: fixed;
+  z-index: 5000;
+}
+
+.crm-datepicker-box {
+  width: 100%;
+  height: 220px;
+  border-radius: 16px;
+  background: #fff;
+  display: flex;
+  gap: 16px;
+  padding: 24px 20px 60px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  overflow: hidden;
+  position: relative;
+}
+
+.crm-datepicker-col {
+  flex: 1;
+  height: 100%;
+  overflow-y: scroll;
+  scroll-snap-type: y mandatory;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.crm-datepicker-col::-webkit-scrollbar {
+  display: none;
+}
+
+.crm-datepicker-item {
+  font-size: 18px;
+  color: #d1d5db;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  scroll-snap-align: center;
+  font-weight: 500;
+}
+
+.crm-datepicker-item.crm-selected {
+  color: #ffffff !important;
+  background: transparent;
+  border-radius: 0;
+  font-weight: 700;
+  position: relative;
+  z-index: 10;
+  margin: 0;
+  padding: 0;
+}
+
+.crm-datepicker-item.crm-spacer {
+  height: 40px;
+}
+
+.crm-selection-line {
+  position: absolute;
+  top: 43%;
+  transform: translateY(-50%);
+  left: 12px;
+  right: 12px;
+  height: 50px;
+  background: #6c63ff;
+  border: none;
+  border-radius: 16px;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.crm-datepicker-actions {
+  position: absolute;
+  bottom: 8px;
+  left: 16px;
+  right: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.crm-cancel-btn {
+  background: none;
+  border: none;
+  color: #6c63ff;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.crm-save-btn {
+  background: #6c63ff;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 20px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+}

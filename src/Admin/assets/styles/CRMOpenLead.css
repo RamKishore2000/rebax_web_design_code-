@@ -1,0 +1,504 @@
+.crm-openlead-container{
+  border: 1px solid #E2E4E9;
+  background: #fff;
+  border-radius: 12px;
+}
+.crm-section-title{
+  font-family: Poppins;
+font-weight: 500;
+font-style: Medium;
+font-size: 20px;
+line-height: 14px;
+letter-spacing: 0px;
+color: #343434;
+
+}
+.crm-card{
+  border: 1px solid #E2E4E999;
+  border-radius: 16px;
+}
+.lead-label{
+  font-family: Manrope;
+font-weight: 500;
+font-style: Medium;
+font-size: 14px;
+line-height: 12px;
+letter-spacing: 0px;
+color: #808080;
+}
+.lead-head{
+  font-family: Manrope !important;
+font-weight: 500;
+font-style: Medium;
+font-size: 16px;
+line-height: 12px;
+letter-spacing: 0px;
+color: #262626;
+}
+.lead-input{
+height: 52px;
+gap: 10px;
+
+opacity: 1;
+border-radius: 10px !important;
+border-width: 1px;
+border: 1px solid #CFD3D4 !important
+
+}
+.slider-wrapper {
+  position: relative;
+  width: 100%;
+  height: 70px; /* extra space for labels */
+}
+
+/* Track base */
+.slider {
+  position: absolute;
+  top: 24px; /* center track vertically */
+  left: 0;
+  right: 0;
+  height: 6px;
+  border-radius: 3px;
+  background: #e6eaf3;
+}
+
+/* Range fill */
+.range {
+  position: absolute;
+  height: 6px;
+  border-radius: 3px;
+}
+.range.purple {
+  background: #5b61f4; /* Area */
+}
+.range.green {
+  background: #21926b; /* Budget */
+}
+
+/* Input sliders (invisible but functional) */
+.thumb {
+  pointer-events: none;
+  position: absolute;
+  height: 0;
+  width: 100%;
+  -webkit-appearance: none;
+  background: transparent;
+  outline: none;
+}
+.thumb::-webkit-slider-thumb {
+  pointer-events: all;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #fff;
+  border: 3px solid #5b61f4;
+  cursor: pointer;
+  -webkit-appearance: none;
+  display: block ;
+  margin-top: 50px;   /* centers thumb on track */
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.15);
+  position: relative;
+  z-index: 5;
+}
+
+.thumb::-moz-range-thumb {
+  pointer-events: all;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #fff;
+  border: 3px solid #5b61f4;
+  cursor: pointer;
+  margin-top: -7px; /* <-- same fix for Firefox */
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.15);
+  z-index: 5;
+}
+
+/* Budget thumbs (green border) */
+.range.green ~ .thumb::-webkit-slider-thumb {
+  border-color: #21926b;
+}
+.range.green ~ .thumb::-moz-range-thumb {
+  border-color: #21926b;
+}
+
+/* Floating labels */
+.thumb-label {
+  position: absolute;
+  top: -8px;
+  transform: translateX(-50%);
+  background: #f0f2f7;
+  padding: 3px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #333;
+  white-space: nowrap;
+}
+
+/* === TICK MARKS BELOW TRACK === */
+.ticks {
+  position: absolute;
+  top: 38px; /* below track */
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: space-between;
+}
+.ticks span {
+  width: 1px;
+  height: 8px;
+  background: #ccc;
+}
+
+.interesested-badge{
+height: 28px;
+gap: 4px;
+opacity: 1;
+border-radius: 29px;
+display: flex;
+align-items: center;
+justify-content: center;
+background-color: #DBEAFD;
+}
+.interesested-badgetext{
+
+font-family: Manrope;
+font-weight: 500;
+font-style: Medium;
+font-size: 14px;
+
+line-height: 100%;
+letter-spacing: 0%;
+color: #2F78EE;
+}
+.crm-register-name{
+  font-family: Manrope;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 16px;
+line-height: 12px;
+letter-spacing: 0px;
+color: #000000;
+}
+.crm-register-date{
+  font-family: Manrope;
+font-weight: 500;
+font-style: Medium;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #7A7A7A;
+}
+.card-img-top{
+  width: 260px !important;
+height: 140px !important;
+opacity: 1;
+border-radius: 10px;
+
+}
+.custom-gap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px; /* spacing between cards */
+}
+
+.custom-gap .col-md-4 {
+  flex: 1 1 calc(33.333% - 40px); /* 3 per row with 40px gap */
+  max-width: calc(33.333% - 40px);
+}
+
+.project-card {
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fff;
+ 
+}
+
+.project-img {
+
+  height: 145px;
+  object-fit: cover;
+  width: 100% !important;
+}
+.lead-project-name{
+  font-family: Manrope;
+font-weight: 700;
+font-style: Bold;
+font-size: 14px;
+line-height: 12px;
+letter-spacing: 0px;
+color: #000000;
+}
+.lead-project-date{
+  font-family: Manrope;
+font-weight: 500;
+font-style: Medium;
+font-size: 10px;
+line-height: 12px;
+letter-spacing: 0px;
+color: #808080;
+}
+.lead-project-location{
+  font-family: Manrope;
+font-weight: 500;
+font-style: Medium;
+font-size: 12px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #7A7A7A;
+}
+.project-card .card-body {
+  text-align: start !important; /* ensures everything is left aligned */
+}
+.site-project{
+  font-family: Manrope;
+font-weight: 500;
+font-style: Medium;
+font-size: 16px;
+line-height: 12px;
+letter-spacing: 0px;
+color: #292929;
+}
+.generate-invoicebtn{
+  width: 290px;
+height: 52px;
+gap: 8px;
+opacity: 1;
+border-radius: 12px;
+padding-top: 16px;
+padding-right: 32px;
+padding-bottom: 16px;
+padding-left: 32px;
+background: #F661CF;
+border: none;
+
+}
+.generate-invoicetext{
+  font-family: Poppins;
+font-weight: 500;
+font-style: Medium;
+font-size: 18px;
+line-height: 20px;
+letter-spacing: 0px;
+color: #fff;
+
+}
+.upcoming-task-crm{
+
+height: 108px;
+border: 1px solid #E2E4E9;
+opacity: 1;
+border-radius: 16px;
+border-width: 1px;
+
+}
+
+.upcoming-task-title{
+  font-family: Manrope;
+font-weight: 500;
+font-style: Medium;
+font-size: 16px;
+line-height: 14px;
+letter-spacing: -0.6%;
+color: #000000;
+}
+.upcoming-task-text{
+  font-family: Manrope;
+font-weight: 500;
+font-style: Medium;
+font-size: 14px;
+line-height: 14px;
+letter-spacing: -0.6%;
+color: #808080;
+}
+.invoice-name{
+  font-family: Manrope;
+font-weight: 700;
+font-style: Bold;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #000000;
+}
+.invoice-label{
+  font-family: Manrope;
+font-weight: 500;
+font-style: Medium;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+color: #7A7A7A;
+}
+.builder-text{
+  font-family: Manrope;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+color: #7A7A7A;
+}
+.builder-label{
+  font-family: Manrope;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+color: #333333;
+}
+/* Tabs */
+.feedback-tab {
+  flex: 1;
+  height: 45px;
+  width: 400px !important;
+  padding: 8px 16px;
+  border: none;
+  background: transparent;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+}
+.feedback-tab.active {
+  background:#DEDEDE;
+  color: #000;
+}
+
+/* Entries */
+.feedback-entry {
+  
+  border-radius: 8px;
+
+gap: 14px;
+opacity: 1;
+border: 1px solid #E2E4E9
+}
+.lead-feedbacktext{
+  font-family: Manrope;
+font-weight: 500;
+font-style: Medium;
+font-size: 14px;
+line-height: 12px;
+letter-spacing: 0px;
+color: #262626;
+
+}
+.submit-feedback{
+  width: 290px;
+height: 52px;
+gap: 8px;
+opacity: 1;
+border-radius: 12px;
+border-width: 1px;
+padding-top: 16px;
+padding-right: 32px;
+padding-bottom: 16px;
+padding-left: 32px;
+background: #262626;
+border: none;
+
+}
+.submit-feedbacktext{
+  font-family: Poppins;
+font-weight: 500;
+font-style: Medium;
+font-size: 18px;
+line-height: 20px;
+letter-spacing: 0px;
+color: #fff;
+}
+.feedback-tab1{
+  width: 400px;
+height: 45px;
+gap: 8px;
+opacity: 1;
+border-radius: 6px;
+border-width: 1px;
+padding-right: 48px;
+padding-left: 48px;
+background: #DEDEDE;
+border: none;
+
+}
+.feedback-tab1text{
+  font-family: Poppins;
+font-weight: 400;
+font-style: Regular;
+font-size: 20px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #282828;
+}
+.feedback-tab2{
+   width: 400px;
+height: 45px;
+gap: 8px;
+opacity: 1;
+border-radius: 6px;
+border-width: 1px;
+padding-right: 48px;
+padding-left: 48px;
+background: transparent;
+border: none;
+}
+.feedback-tab2text{
+  font-family: Poppins;
+font-weight: 400;
+font-style: Regular;
+font-size: 20px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #282828;
+
+}
+.feedback-date-crm{
+
+font-family: Manrope;
+font-weight: 500;
+font-style: Medium;
+font-size: 12px;
+leading-trim: NONE;
+line-height: 12px;
+letter-spacing: 0px;
+color: #808080;
+}
+.feedback-text-crm{
+  font-family: Manrope;
+font-weight: 500;
+font-style: Medium;
+font-size: 15px;
+leading-trim: NONE;
+line-height: 25px;
+letter-spacing: 0px;
+color: #3E3E3E;
+}
+.add-task-btn {
+  position: fixed;
+  right: 30px;            /* distance from right edge */
+  top: 50%;               /* vertical center */
+  transform: translateY(-50%);
+  
+  width: 136px;
+  height: 58px;
+  border-radius: 15px;
+  
+  gap: 8px;
+  background: #262626;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transition: background 0.2s ease;
+  z-index: 1050;          /* keep above content */
+}
+
+.add-task-btn:hover {
+  background: #000;       /* darker on hover */
+}

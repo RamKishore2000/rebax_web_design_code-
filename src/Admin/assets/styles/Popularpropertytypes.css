@@ -1,0 +1,120 @@
+/* Unique prefix: ppt- (Popular Property Types) */
+
+.ppt-page {
+  min-height: 100vh;
+  background: #fafafa;
+  color: #0f172a;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+}
+
+/* content area */
+.ppt-content-wrap { display: flex; flex-direction: column; min-width: 0; }
+
+/* container card */
+.ppt-container-card { border-radius: 12px; border: 1px solid #eceff3; }
+
+/* header */
+.ppt-header-row { width: 100%; }
+.ppt-back-btn {
+  background: #fff;
+  border: 1px solid #e6e9ee;
+  border-radius: 8px;
+  width: 36px; height: 36px;
+  display: grid; place-items:center; cursor:pointer;
+}
+.ppt-page-title { font-size: 20px; font-weight: 700; margin: 0; }
+.ppt-label { font-size: 12px; color: #6b7280; margin-bottom: 4px; }
+.ppt-select { min-width: 160px; padding: 6px 10px; border-radius: 8px; border: 1px solid #e6e9ee; }
+.ppt-apply-btn { padding: 8px 14px; border-radius: 8px; }
+
+/* grid two columns */
+.ppt-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 12px;
+}
+
+/* item card */
+.ppt-item-card {
+  border-radius: 10px;
+  border: 1px solid #eceff3;
+  background: #fff;
+  overflow: hidden;
+}
+.ppt-item-body { padding: 14px; }
+
+/* left rank */
+.ppt-rank {
+  width: 34px; height: 34px; border-radius: 999px;
+  border: 1px solid #e6e9ee; display: grid; place-items: center;
+  font-weight: 600; color: #111827; margin-right: 12px; flex-shrink: 0;
+}
+
+/* title line */
+.ppt-title { font-size: 14px; font-weight: 600; color: #3F3F3F; }
+.ppt-type-name { color: #111827; font-weight: 600; }
+.ppt-type-ico { margin-left: 6px; color: #6b7280; }
+
+/* thin separator under title */
+.ppt-borderline {
+  border-bottom: 1px solid #e9eef3;
+  margin: 8px 0 10px 0;
+}
+
+/* meta 2x2 grid inside card */
+.ppt-meta-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 18px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ppt-meta-cell {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-width: 0;
+}
+
+/* left part: icon + label */
+.ppt-meta-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+/* .ppt-meta-icon { width: 16px; height: 16px; display: inline-block; color: #6b7280; } */
+
+.ppt-type-icon {
+  width: 16px;
+  height: 16px;
+  margin-left: 6px;
+  vertical-align: middle;
+}
+
+.ppt-meta-text {
+  font-size: 10px;
+  color: #3F3F3F;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: block;        /* make sure it’s treated as a box */
+  max-width: 120px;      /* adjust width for your layout */
+}
+
+
+/* right value */
+.ppt-meta-value { font-weight: 700; color: #6F70FA; font-size: 13px; }
+
+/* container centering on very wide screens */
+@media (min-width: 1800px) {
+  .ppt-container-card, .ppt-grid { max-width: 1680px; margin-left: auto; margin-right: auto; }
+}
+
+/* collapse to single column under 992 */
+@media (max-width: 991px) {
+  .ppt-grid { grid-template-columns: 1fr; }
+}

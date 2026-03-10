@@ -1,0 +1,379 @@
+/* Layout */
+.ratings-page {
+  display: flex;
+  background: #f9f9fb;
+  height: 100vh;
+}
+
+.crm-openlead-container {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+.ratings-title {
+  font-size: 18px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+}
+
+.back-icon {
+  cursor: pointer;
+  width: 20px;
+}
+
+.add-review-btn {
+ width: 106px;
+height: 35px;
+opacity: 1;
+border-radius: 7px;
+border-width: 1px;
+gap: 8px;
+border: 1px solid #787575;
+background: none;
+
+}
+
+/* --- Toggle Switches --- */
+.toggle-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Outer Container */
+.switch-toggle {
+  position: relative !important;
+  width: 108px;
+  height: 36px;
+  border-radius: 44px;
+  border: 1px solid #e2e4e9;
+  display: flex;
+  align-items: center !important;
+  justify-content: center !important;
+  padding:12px;
+  cursor: pointer;
+  background: #fff;
+  transition: all 0.3s ease;
+}
+
+/* Track */
+.switch-track {
+  position: absolute;
+  width: 60px !important;
+  height: 14px;
+  border-radius: 40px;
+  background: #e9ebf0;
+  left: 6px;
+  transition: all 0.3s ease;
+}
+.toggle-group {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+
+/* Thumb/Icon Container */
+.switch-thumb {
+  position: absolute;
+  left: 4px;
+ 
+  z-index: 2;
+  transition: all 0.3s ease;
+}
+
+.switch-thumb img {
+  width: 24px;
+  height: 24px;
+}
+
+/* Count */
+.switch-count {
+  margin-left: auto;
+  font-weight: 600;
+  color: #555;
+  z-index: 2;
+  font-size: 15px;
+}
+
+
+.on-like .switch-track {
+  background: #35c759;
+}
+
+.on-like .switch-thumb {
+  transform: translateX(56px);
+}
+
+.on-like .switch-count {
+  color: #35c759;
+}
+
+
+
+.on-dislike .switch-track {
+  background: #ff3b30;
+}
+
+.on-dislike .switch-thumb {
+  transform: translateX(56px);
+}
+
+.on-dislike .switch-count {
+  color: #ff3b30;
+}
+
+.progress-bar-container {
+  display: flex; /* Align both bars side-by-side */
+  width: 350px;
+  height: 3px;
+  background: #e9ebf0;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-like {
+  background: #35c759; /* Green */
+  height: 100%;
+  transition: width 0.4s ease;
+}
+
+.progress-dislike {
+  background: #ff3b30; /* Red */
+  height: 100%;
+  transition: width 0.4s ease;
+}
+
+/* --- Review Cards --- */
+.review-card {
+  background: #fefefe;
+  border: 1px solid #ececec;
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 16px;
+  transition: box-shadow 0.3s ease;
+}
+
+.review-card:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.review-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.reviewer-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.review-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.reviewer-name {
+ font-family: Poppins;
+font-weight: 500;
+font-style: Medium;
+font-size: 15px;
+
+line-height: 100%;
+letter-spacing: 0%;
+color: #000000;
+}
+
+.review-text {
+ font-family: Poppins;
+font-weight: 500;
+font-style: Medium;
+font-size: 15px;
+line-height: 150%;
+letter-spacing: 2%;
+color: #505050;
+}
+
+.review-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.review-date {
+  font-family: Poppins;
+font-weight: 500;
+font-style: Medium;
+font-size: 15px;
+line-height: 150%;
+letter-spacing: 2%;
+color: #A7A7A7;
+}
+
+.review-thumb {
+  width: 18px;
+  height: 18px;
+}
+
+/* View All Button */
+.view-all-btn {
+  width: 290px;
+height: 52px;
+opacity: 1;
+top: 1202px;
+left: 624px;
+border-radius: 12px;
+border-width: 1px;
+gap: 8px;
+border: 1px solid var(--main-Color, #6F70FA);
+background: transparent;
+
+}
+
+.view-all-btntext{
+    font-family: Poppins;
+font-weight: 500;
+font-style: Medium;
+font-size: 18px;
+line-height: 20px;
+letter-spacing: 0px;
+color: #6F70FA;
+}
+/* ===============================
+   Ratings Modal Styles (Unique)
+   =============================== */
+/* Overlay background */
+.ratings-modal-overlay {
+    
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.35);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 3000;
+}
+
+/* Modal container */
+.ratings-modal-container {
+  background: #fff;
+  border-radius: 10px;
+ width: 786px !important;
+
+  padding: 24px;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Title */
+.ratings-modal-title {
+  font-size: 16px;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Like/Dislike section */
+.ratings-modal-like-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  margin-bottom: 18px;
+}
+
+/* Like & Dislike options (shared) */
+.ratings-like-option,
+.ratings-dislike-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  color: #444;
+  transition: all 0.2s ease-in-out;
+}
+
+/* Icons */
+.ratings-like-option img,
+.ratings-dislike-option img {
+  width: 20px;
+  height: 20px;
+  transition: transform 0.2s ease-in-out;
+}
+
+/* Hover feedback */
+.ratings-like-option:hover img,
+.ratings-dislike-option:hover img {
+  transform: scale(1.05);
+}
+
+/* Selected (active) states */
+.ratings-like-option.selected {
+  color: #34C759; /* Green for Like */
+  font-weight: 600;
+}
+
+.ratings-dislike-option.selected {
+  color: #FF3B30; /* Red for Dislike */
+  font-weight: 600;
+}
+
+.ratings-like-option.selected img,
+.ratings-dislike-option.selected img {
+  transform: scale(1.1);
+}
+
+/* Input field */
+.ratings-modal-input label {
+  display: block;
+  font-size: 13px;
+  color: #444;
+  margin-bottom: 4px;
+}
+
+.ratings-modal-input textarea {
+  width: 100%;
+  height: 100px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 10px;
+  font-size: 14px;
+  resize: none;
+  margin-bottom: 20px;
+}
+
+/* Submit button */
+.ratings-modal-submit-btn {
+  width: 100%;
+  background: #6b63ff;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.ratings-modal-submit-btn:hover {
+  opacity: 0.9;
+}
+.enter-review{
+    font-family: Manrope;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0px;
+color: #262626;
+}

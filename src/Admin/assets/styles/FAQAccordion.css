@@ -1,0 +1,203 @@
+.faq-content {
+    border-radius: 12px;
+ border: 1px solid #E2E4E9 !important
+}
+
+.faq-card {
+
+  border-radius: 10px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  border: 1px solid #E2E4E9
+}
+
+.faq-card button {
+  font-size: 16px;
+  font-weight: 500;
+  color: #111827;
+  background-color: #fff;
+  cursor: pointer;
+}
+
+.faq-card button:hover {
+  background-color: #f9fafb;
+}
+
+.faq-card p {
+  font-size: 14px;
+  color: #4b5563;
+  margin: 0;
+}
+
+.faq-card iframe {
+  border-radius: 8px;
+  margin-top: 10px;
+}
+
+/* Smooth expand/collapse */
+.faq-card .faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.35s ease, padding 0.35s ease;
+  font-family: Manrope;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 15px;
+line-height: 100%;
+letter-spacing: 2%;
+color: #929292;
+
+}
+
+.faq-card.active .faq-answer {
+  max-height: 600px; /* enough to fit text + video */
+  padding-top: 8px;
+}
+.helpsupport{
+    font-family: Poppins;
+font-weight: 500;
+font-style: Medium;
+font-size: 18px;
+line-height: 12px;
+letter-spacing: 0px;
+color: #262626;
+}
+.faqs-helpsupport{
+font-family: Manrope;
+font-weight: 700;
+font-style: Bold;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 2%;
+color: #262626;
+}
+.faq-question{
+font-family: Manrope;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 2%;
+color: #262626;
+
+}
+
+
+.video-container {
+  position: relative;
+  width: 100%;
+  /* 16:9 aspect ratio -> 9/16 = 56.25% */
+  padding-bottom: 56.25%;
+  height: 0;
+}
+
+.video-container iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+
+/* -----------------------------
+   ADDED: icons + modals + add button styles
+   Unique classes prefixed with .faq- to avoid collisions
+   ----------------------------- */
+
+/* right-side action icons inside each FAQ row */
+.faq-action-icons {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.faq-icon-btn {
+  background: transparent;
+  border: none;
+  padding: 6px;
+  display: inline-grid;
+  place-items: center;
+  cursor: pointer;
+  border-radius: 6px;
+}
+.faq-icon-btn img { display:block; width:18px; height:18px; object-fit:contain; }
+
+/* hover subtle background for icons */
+.faq-icon-btn:hover {
+  background: rgba(6, 12, 34, 0.04);
+}
+
+/* Floating Add FAQ button (keeps minimal visual weight and sits near the FAQ list) */
+.faq-add-btn {
+  position: absolute;
+  right: 48px; /* fine tune based on layout */
+  top: 120px;
+  z-index: 1200;
+  border-radius: 8px;
+  background: #0f172a;
+  color: #fff;
+  padding: 8px 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 8px 24px rgba(15,23,42,0.08);
+}
+
+/* When the page is small, make the floating button inline (so it won't overflow) */
+@media (max-width: 1199px) {
+  .faq-add-btn { position: relative; top: 8px; right: 0; margin-bottom: 12px; }
+}
+
+/* Modal overlay & modal (simple, re-using project look) */
+.faq-modal-overlay {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: rgba(11,15,29,0.45);
+  z-index: 1500;
+  padding: 20px;
+}
+
+.faq-modal {
+  width: 640px;
+  max-width: calc(100% - 48px);
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 12px 40px rgba(2,6,23,0.12);
+  overflow: hidden;
+  border: 1px solid #eef2f7;
+}
+
+.faq-modal .faq-modal-header { padding: 14px 18px; border-bottom: 1px solid #f2f4f8; display:flex; align-items:center; justify-content:space-between; }
+.faq-modal .faq-modal-body { padding: 16px 18px; }
+.faq-modal .faq-modal-actions { padding: 12px 18px; border-top: 1px solid #f2f4f8; display:flex; justify-content:flex-end; gap:8px; }
+
+.faq-modal .btn-close {
+  border: none;
+  background: transparent;
+  font-size: 18px;
+  cursor: pointer;
+  padding: 6px;
+  border-radius: 6px;
+}
+.faq-modal .btn-close:hover { background: rgba(6,12,34,0.04); }
+
+/* small adjustments so modal inputs look same as project */
+.faq-modal .form-control, .faq-modal .form-select, .faq-modal textarea {
+  border-radius: 8px;
+  border: 1px solid #e8edf2;
+}
+.faq-modal .form-label { font-weight: 600; margin-bottom: 6px; }
+
+/* For the edit modal 'Delete' button style (left) */
+.faq-modal .btn-outline-secondary { border-radius: 8px; padding: 8px 14px; }
+
+/* Accessibility small - ensure focus outlines exist */
+.faq-icon-btn:focus, .faq-add-btn:focus, .faq-modal .btn-close:focus { outline: 2px solid rgba(99,102,241,0.25); outline-offset: 2px; }
+
+/* End of added styles */

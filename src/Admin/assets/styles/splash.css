@@ -1,0 +1,25 @@
+.splash-screen {
+  background-color: #6F70FA; /* purple background */
+  width: 100vw;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1050;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.splash-text {
+  font-family: Conthrax;
+font-weight: 600;
+font-style: Semi Bold;
+font-size: 48px;
+
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+color: #FFFFFF;
+
+}

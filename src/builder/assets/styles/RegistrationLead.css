@@ -1,0 +1,171 @@
+.registrationlead-layout {
+  display: flex;
+  height: 100vh;
+  background: #f9fafb;
+}
+
+.registrationlead-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.registrationlead-container {
+  padding: 20px;
+}
+
+.registrationlead-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.registrationlead-title {
+  font-size: 24px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.registrationlead-backicon {
+  cursor: pointer;
+}
+
+.registrationlead-filterbtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background: #fff;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  color: #111827;
+}
+
+.registrationlead-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 16px 20px;
+  margin-bottom: 10px;
+}
+
+.registrationlead-cardleft h4 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #222;
+}
+
+.registrationlead-cardleft p {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #555;
+}
+
+.registrationlead-cardstatus span {
+  font-size: 13px;
+  padding: 4px 10px;
+  border-radius: 12px;
+}
+
+.registrationlead-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 99999;
+}
+
+.registrationlead-modal {
+  background: #fff;
+  border-radius: 10px;
+  width: 650px;
+  max-width: 95%;
+  max-height: 90vh;
+  padding: 25px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  position: relative;
+  overflow-y: auto;
+}
+
+.registrationlead-closebtn {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  border: none;
+  background: transparent;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.registrationlead-modal h3 {
+  margin-bottom: 20px;
+}
+
+.registrationlead-modal label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+
+.registrationlead-modal input,
+.registrationlead-modal select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  background: #fff;
+}
+
+.registrationlead-date-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.registrationlead-modal-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  position: sticky;
+  bottom: 0;
+  background: #fff;
+  padding-top: 10px;
+}
+
+.registrationlead-clearbtn {
+  flex: 1;
+  margin-right: 10px;
+  padding: 12px;
+  border: 1px solid #6c63ff;
+  border-radius: 6px;
+  background: transparent;
+  color: #6c63ff;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.registrationlead-applybtn {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  background: #6c63ff;
+  color: #fff;
+  font-weight: 500;
+  cursor: pointer;
+}

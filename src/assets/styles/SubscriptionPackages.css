@@ -1,0 +1,356 @@
+.subscription-container {
+    padding: 20px;
+    background: #fff !important;
+    font-family: 'Poppins', sans-serif;
+}
+.subscription-total{
+ 
+border-radius: 12px;
+border-width: 1px;
+ 
+opacity: 1;
+border: 1px solid #E2E4E9
+}
+.billing-tabs {
+    width: 350px;
+    height: 46px;
+    background: #F6F8FA;
+    border: 1px solid #EFEFEF;
+    border-radius: 24px;
+    display: flex;
+    align-items: center;
+    padding: 4px;
+    margin: 0 auto;
+    /* centers the box */
+}
+ 
+.billing-tabs .tab {
+    flex: 1;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 400;
+    color: #999999;
+    border-radius: 24px;
+    cursor: pointer;
+    padding: 8px 0;
+}
+ 
+.billing-tabs .tab.active {
+    background: #1E1E2D;
+    color: #fff;
+}
+ 
+ 
+/* Package Cards */
+.package-card {
+    width: 223px;
+    height: 291px;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #DEDEDE;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    background: #fff;
+}
+ 
+ 
+.package-card .card-content {
+    flex-grow: 1;
+}
+ 
+.package-card button {
+    margin-top: auto;
+}
+ 
+.package-card h6 {
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+ 
+.package-card .subtitle {
+    font-size: 14px;
+    color: #666;
+}
+ 
+.package-card h4 {
+    margin: 10px 0;
+}
+ 
+.package-card ul {
+    padding-left: 0;
+    list-style: none;
+    font-size: 14px;
+    text-align: left;
+}
+ 
+.package-card ul li {
+    margin-bottom: 5px;
+}
+ 
+.counter {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+ 
+.counter button {
+    border: 1px solid #ccc;
+    background: #fff;
+    border-radius: 5px;
+    width: 30px;
+    height: 30px;
+}
+ 
+/* Buttons */
+.btn-purple {
+    background: #6F70FA;
+    color: white;
+    border-radius: 6px;
+    border: none;
+    padding: 8px;
+}
+ 
+.btn-light-custom {
+    background: #EBEBEB;
+    border: none;
+ 
+ 
+ 
+    border-radius: 6px;
+    padding: 8px;
+    color: #000000 !important;
+}
+ 
+/* Push Credits */
+.push-credits {
+    border: 1px solid #EFEFEF;
+    border-radius: 10px;
+    padding: 20px;
+}
+ 
+.credit-buttons {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+ 
+.note {
+    font-family: Poppins;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 12px;
+ 
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #363636;
+}
+ 
+/* Support */
+.support-box {
+    background: #8788FD1A;
+    padding: 20px;
+    height: 155px;
+    border-radius: 10px;
+    text-align: center;
+}
+ 
+.subscription-free-package {
+    font-family: Manrope;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #000000;
+}
+ 
+.subscriptio-subtitle-package {
+    font-family: Manrope;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #7A7A7A;
+}
+ 
+.subscription-pkgprice {
+    font-family: Manrope;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #000000;
+}
+ 
+.subscription-pkgcycle {
+    font-family: Poppins;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 10px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #7A7A7A;
+}
+ 
+.list-item-sub {
+    font-family: Poppins;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #7A7A7A;
+}
+ 
+.pkg-button-text {
+    font-family: Poppins;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 15px;
+    line-height: 20px;
+    letter-spacing: 0px;
+    color: #FFFFFF;
+}
+ 
+.quantity-box {
+    display: flex;
+    align-items: center;
+ 
+    border-radius: 8px;
+ 
+}
+ 
+.qty-btn {
+    background: #6a63f6;
+    border: none;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    width: 32px;
+    height: 32px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+ 
+.qty-btn:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+}
+ 
+.qty-value {
+    margin: 0 12px;
+    font-size: 16px;
+    font-weight: 600;
+}
+ 
+.push-notification-credit {
+    font-family: Poppins;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 20px;
+    line-height: 18px;
+    letter-spacing: 0%;
+    color: #1E1E2D
+}
+ 
+.creditss {
+    font-family: Poppins;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #282828;
+}
+ 
+.push-credit-input {
+    height: 45px;
+ 
+    border-radius: 8px;
+    border-width: 1px;
+    opacity: 1;
+    border: 1px solid #D5D5D5
+}
+ 
+.btn-purplebtn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 330px !important;
+    background: #6F70FA;
+    height: 48px;
+ 
+    border-radius: 12px;
+    opacity: 1;
+    gap: 8px;
+    padding-top: 15px;
+    padding-right: 32px;
+    padding-bottom: 16px;
+    padding-left: 32px;
+    border: none;
+}
+.btn-purpletext{
+font-family: Poppins;
+font-weight: 500;
+font-style: Medium;
+font-size: 17px;
+ 
+line-height: 20px;
+letter-spacing: 0px;
+color: #fff;
+ 
+}
+.note-price{
+    font-family: Poppins;
+font-weight: 400;
+font-style: Regular;
+font-size: 12px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #313030;
+ 
+}
+.contact-head-sub{
+font-family: Poppins;
+font-weight: 500;
+font-style: Medium;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #000000
+}
+.contact-head-subtext{
+    font-family: Poppins;
+font-weight: 400;
+font-style: Regular;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+color: #4A4A4A;
+}
+.btn-contactbtn{
+    width: 187px !important;
+height: 40px;
+border-radius: 10px;
+opacity: 1;
+gap: 8px;
+ 
+background: #4F92FF;
+border: none;
+ 
+}
+.btn-contactbtntxt{
+    font-family: Poppins;
+font-weight: 500;
+font-style: Medium;
+font-size: 17px;
+line-height: 20px;
+letter-spacing: 0px;
+color: #FFFFFF;
+}

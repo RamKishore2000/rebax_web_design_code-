@@ -1,0 +1,248 @@
+.crm-container {
+  background: #fff;
+  border-radius: 10px;
+  border: 1px solid #E2E4E9;
+}
+
+.crm-head {
+  font-family: Poppins;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 24px;
+  line-height: 18px;
+  color: #1E1E2D;
+}
+
+/* Tabs container */
+.crm-tabs {
+  background: #F7F7F7;
+  border: 1px solid #E2E4E9;
+  border-radius: 24px;
+  width: 350px;
+  height: 46px;
+  padding: 4px;
+  display: flex;
+  justify-content: space-between;
+}
+.crm-tabs1 {
+ 
+  width: 350px;
+  height: 46px;
+  padding: 4px;
+  display: flex;
+  justify-content: space-between;
+  
+}
+
+/* Individual tab */
+.crm-tab4 {
+border: 1px solid #E2E4E9;
+  background: transparent;
+  font-family: Poppins;
+  font-weight: 400;
+  font-size: 16px;
+  border-radius: 24px;
+  width: 50%;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #999999;
+  cursor: pointer;
+  transition: 0.2s;
+  margin-left: "10px";
+}
+.crm-tab {
+  border: none;
+  background: transparent;
+  font-family: Poppins;
+  font-weight: 400;
+  font-size: 16px;
+  border-radius: 24px;
+  width: 50%;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #999999;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+/* Active tab */
+.crm-tab.active {
+  background: #1E1E2D;
+  color: #ffffff;
+}
+.crm-tab.active1 {
+  background: #6F70FA;
+  color: #ffffff;
+}
+.crm-tab4.active {
+  background: #1E1E2D;
+  color: #ffffff;
+}
+.crm-tab4{
+ margin-left: "10px";
+}
+
+
+/* Lead card container */
+.crm-card {
+  background: #fff;
+  border: 1px solid #E2E4E9;
+  border-radius: 8px;
+  transition: 0.3s;
+  cursor: pointer;
+}
+.crm-card1 {
+  background: #fff;
+  border: 1px solid #E2E4E9;
+  border-radius: 4px;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+/* When expanded */
+.crm-card.open {
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.05);
+}
+.status-wrapper {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 100px; /* match the longest status width ("Contacted") */
+}
+.status-badge {
+  font-size: 13px;
+  font-weight: 500;
+  padding: 4px 12px;
+  border-radius: 999px;
+  white-space: nowrap;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.status-badge.contacted {
+  background: #77C85226;
+  color: #28a745;
+}
+
+.status-badge.dead {
+  background: #FF32231A;
+  color: #FF3223;
+}
+.crm-expandcardtext{
+font-family: Poppins;
+font-weight: 400;
+font-style: Regular;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0%;
+vertical-align: middle;
+color: #484848;
+}
+.crm-expanded {
+  animation: fadeIn 0.2s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-5px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Dropdown arrow */
+.dropdown-toggle-icon {
+  font-size: 14px;
+  cursor: pointer;
+  margin-left: 6px;
+  user-select: none;
+  color: #666;
+}
+
+.dropdown-toggle-icon:hover {
+  color: #000;
+}
+.crm-lead-name{
+  font-family: Poppins;
+font-weight: 500;
+font-style: Medium;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+vertical-align: middle;
+color: #000000;
+
+}
+.crm-lead-phone-number{
+  font-family: Poppins;
+font-weight: 400;
+font-style: Regular;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0%;
+vertical-align: middle;
+color: #525252;
+}
+.crm-feedback-btn{
+height: 52px;
+gap: 8px;
+width: 100%;
+opacity: 1;
+border-width: 1px;
+border-radius: 7px;
+padding-top: 14px;
+padding-right: 24px;
+padding-bottom: 14px;
+padding-left: 24px;
+background-color: #FFFFFF;
+border: 1px solid #3B3B3B
+
+}
+.crm-openlead-btn{
+  width: 100%;
+height: 52px;
+gap: 8px;
+
+opacity: 1;
+border-radius: 7px;
+padding-top: 14px;
+padding-right: 24px;
+padding-bottom: 14px;
+padding-left: 24px;
+background: #1E1E2D;
+}
+.crm-openlead-text{
+  font-family: Inter;
+font-weight: 600;
+font-style: Semi Bold;
+font-size: 16px;
+line-height: 22px;
+letter-spacing: 0%;
+color: #FFFFFF;
+}
+.crm-feedback-text{
+  font-family: Inter;
+font-weight: 600;
+font-style: Semi Bold;
+font-size: 16px;
+line-height: 22px;
+letter-spacing: 0%;
+color:#3A3A3A;
+
+
+}
+.add-lead-fixed {
+  position: fixed;           /* keeps it visible always */
+  bottom: 20px;              /* distance from bottom */
+  right: 20px;               /* distance from right */
+  z-index: 1050;             /* stays above other elements */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* optional shadow */
+  transition: all 0.3s ease;
+}
+
+.add-lead-fixed:hover {
+  transform: translateY(-2px);
+}

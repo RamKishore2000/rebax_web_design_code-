@@ -1,0 +1,820 @@
+/* ManageSubscriptions.css — unique ps- prefix to avoid collisions */
+
+/* page */
+.ps-page {
+  min-height: 100vh;
+  background: #F5F7FA;
+  font-family: 'Poppins', Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial;
+  color: #0f172a;
+}
+
+.ps-content-wrap {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.ps-outer {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+/* container card */
+.ps-container-card {
+  border-radius: 16px;
+  border: 1px solid #E5E7EB;
+  background: #FFFFFF;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.ps-card-body {
+  padding: 32px;
+}
+
+/* header */
+.ps-back-btn {
+  border: none;
+  background: transparent;
+  font-size: 24px;
+  cursor: pointer;
+  padding: 0;
+  color: #000000;
+}
+
+.ps-title {
+  font-size: 22px;
+  font-weight: 600;
+  color: #000000;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* controls row */
+.ps-controls-row {
+  margin-top: 24px;
+  margin-bottom: 24px;
+}
+
+.ps-user-type-label {
+  font-size: 16px;
+  font-weight: 500;
+  color: #000000;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* user type chips */
+.ps-user-type {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.ps-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+ 
+  font-weight: 500;
+  font-size: 14px;
+  cursor: pointer;
+  background: #FFFFFF;
+  color: #6B7280;
+  transition: all 0.2s ease;
+  font-family: 'Poppins', sans-serif;
+}
+
+.ps-chip input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #6366F1;
+  cursor: pointer;
+}
+
+.ps-chip-active {
+  background: #FFFFFF;
+  border-color: #6366F1;
+  color: #000000;
+}
+
+/* billing toggle */
+.ps-billing-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.ps-billing-toggle {
+  display: inline-flex;
+  background: #F3F4F6;
+  border-radius: 50px;
+  padding: 4px;
+  gap: 4px;
+}
+
+.ps-toggle-btn {
+  border: none;
+  background: transparent;
+  padding: 10px 28px;
+  border-radius: 50px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 14px;
+  color: #6B7280;
+  transition: all 0.2s ease;
+  font-family: 'Poppins', sans-serif;
+}
+
+.ps-toggle-btn.active {
+  background: #1F2937;
+  color: #FFFFFF;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* plans row container */
+.ps-plans-row {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 20px;
+  position: relative;
+  width: 100%;
+}
+
+/* plans grid */
+.ps-plans-grid {
+  display: flex;
+  gap: 20px;
+  max-width: fit-content;
+  margin: 0 auto;
+}
+
+/* second row for 2 cards */
+.ps-second-row {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* plan card */
+.ps-plan-card {
+  border-radius: 12px;
+  border: 1px solid #E5E7EB;
+  background: #FFFFFF;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  transition: all 0.2s ease;
+  min-height: 280px;
+  width: 280px;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.ps-plan-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  border-color: #6F70FA;
+}
+
+.ps-plan-card:focus,
+.ps-plan-card:active {
+  border-color: #6F70FA;
+  outline: none;
+}
+
+.ps-plan-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 48px;
+}
+
+.ps-plan-header-left {
+  flex: 1;
+}
+
+.ps-plan-title {
+  font-weight: 600;
+  font-size: 16px;
+  color: #000000;
+  margin-bottom: 4px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.ps-plan-sub {
+  color: #6B7280;
+  font-size: 13px;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* active badge */
+.ps-badge-active {
+  background: transparent;
+  color: #4BB61A;;
+  font-weight: 600;
+  padding: 0;
+  font-size: 14px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.ps-plan-body {
+  flex: 1;
+}
+
+.ps-plan-price-wrapper {
+  margin-bottom: 16px;
+}
+
+.ps-original-price {
+  font-size: 13px;
+  color: #9CA3AF;
+  text-decoration: line-through;
+  margin-bottom: 4px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.ps-plan-price {
+  font-weight: 700;
+  font-size: 20px;
+  color: #000000;
+  font-family: 'Poppins', sans-serif;
+}
+
+.ps-period {
+  font-size: 14px;
+  font-weight: 400;
+  color: #6B7280;
+}
+
+.ps-plan-features {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 16px 0;
+}
+
+.ps-feature {
+  margin-bottom: 8px;
+  color: #4B5563;
+  font-size: 13px;
+  font-family: 'Poppins', sans-serif;
+  position: relative;
+  padding-left: 20px;
+}
+
+.ps-feature::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: #6F70FA;
+  font-weight: 600;
+}
+
+.ps-plan-label {
+    display: inline-block;
+    background: #6F70FA;
+    color: #FFFFFF;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 8px;
+    font-weight: 500;
+    font-family: 'Poppins', sans-serif;
+}
+
+.ps-save-percent {
+    color: #FF754C;
+    font-size: 11px;
+    font-weight: 600;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* actions */
+.ps-plan-actions {
+  display: flex;
+  gap: 12px;
+  padding-top: 16px;
+  border-top: 1px solid #F3F4F6;
+}
+
+.ps-btn-edit {
+  flex: 1;
+  padding: 10px 20px;
+  background: transparent;
+  border: 1px solid #6366F1;
+  border-radius: 8px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  color: #6366F1;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.ps-btn-edit:hover {
+  background: #EEF2FF;
+}
+
+.ps-btn-delete {
+  flex: 1 1;
+    background: rgba(254, 0, 0, 0.1);
+    padding: 10px 20px;
+    border: 1px solid #EF4444;
+    border-radius: 8px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    color: #FE0000;
+  transition: all 0.2s ease;
+}
+
+.ps-btn-delete:hover {
+  background: #FEF2F2;
+}
+
+/* add plan wrapper */
+.ps-add-plan-wrapper {
+  position: fixed;
+  right: 80px;
+  top: 280px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+}
+
+.ps-add-plan-btn {
+  border: none;
+  background: #1F2937;
+  color: #FFFFFF;
+  padding: 14px 28px;
+  border-radius: 8px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.ps-add-plan-btn:hover {
+  background: #111827;
+}
+
+/* credits section */
+.ps-credits-section {
+  padding-top: 32px;
+  border-top: 1px solid #F3F4F6;
+}
+
+.ps-credits-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #000000;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* credits grid */
+.ps-credits-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.ps-credit-item {
+  border-radius: 12px;
+  border: 1px solid #E5E7EB;
+  background: #FFFFFF;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.ps-credit-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.ps-credit-name {
+  font-weight: 600;
+  font-size: 12px;
+  color: #000000;
+  margin-bottom: 4px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.ps-credit-desc {
+    font-size: 12px;
+    color: #363636;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+}
+
+.ps-credit-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ps-credit-price {
+  font-weight: 700;
+  font-size: 16px;
+  color: #000000;
+  font-family: 'Poppins', sans-serif;
+}
+
+.ps-credit-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ps-icon-btn {
+  background: transparent;
+  border: none;
+  padding: 8px;
+  cursor: pointer;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.ps-icon-btn:hover {
+  background: #F3F4F6;
+}
+
+.ps-icon-btn img {
+  width: 20px;
+  height: 20px;
+}
+
+/* add credit button */
+.ps-add-credit-btn {
+  border-radius: 8px;
+  padding: 14px 32px;
+  background: #6366F1;
+  border: none;
+  color: #FFFFFF;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  float: right;
+}
+
+.ps-add-credit-btn:hover {
+  background: #4F46E5;
+}
+
+/* Modal Styles */
+.sub-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+  animation: fadeIn 0.2s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.sub-modal-content {
+  background: #FFFFFF;
+  border-radius: 16px;
+  width: 90%;
+  max-width: 600px;
+  max-height: 90vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  animation: slideUp 0.3s ease;
+}
+
+.sub-modal-small {
+  max-width: 500px;
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.sub-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px;
+  border-bottom: 1px solid #F3F4F6;
+}
+
+.sub-modal-title {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  font-size: 20px;
+  color: #000000;
+  margin: 0;
+}
+
+.sub-modal-close {
+  background: transparent;
+  border: none;
+  font-size: 32px;
+  color: #6B7280;
+  cursor: pointer;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+  padding: 0;
+  line-height: 1;
+}
+
+.sub-modal-close:hover {
+  background: #F3F4F6;
+  color: #000000;
+}
+
+.sub-modal-body {
+  padding: 24px;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.sub-modal-body::-webkit-scrollbar {
+  width: 6px;
+}
+
+.sub-modal-body::-webkit-scrollbar-track {
+  background: #F3F4F6;
+  border-radius: 3px;
+}
+
+.sub-modal-body::-webkit-scrollbar-thumb {
+  background: #D1D5DB;
+  border-radius: 3px;
+}
+
+.sub-modal-body::-webkit-scrollbar-thumb:hover {
+  background: #9CA3AF;
+}
+
+.sub-modal-footer {
+  display: flex;
+  gap: 12px;
+  padding: 20px 24px;
+  border-top: 1px solid #F3F4F6;
+}
+
+/* Form Elements */
+.sub-form-group {
+  margin-bottom: 20px;
+}
+
+.sub-form-label {
+  display: block;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  color: #525252;
+  margin-bottom: 8px;
+}
+
+.sub-form-control {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #E5E7EB;
+  border-radius: 8px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  color: #1F2937;
+  background: #FFFFFF;
+  transition: all 0.2s ease;
+}
+
+.sub-form-control:focus {
+  outline: none;
+  border-color: #6366F1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+}
+
+.sub-form-control::placeholder {
+  color: #9CA3AF;
+}
+
+select.sub-form-control {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg width='12' height='8' viewBox='0 0 12 8' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1.5L6 6.5L11 1.5' stroke='%236B7280' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 16px center;
+  padding-right: 40px;
+  cursor: pointer;
+}
+
+.sub-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.sub-add-feature-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0;
+  background: transparent;
+  border: none;
+  color: #6F70FA;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-top: 8px;
+}
+
+.sub-add-feature-btn:hover {
+  opacity: 0.8;
+}
+
+.sub-plus-icon {
+  font-size: 18px;
+  color: #6F70FA;
+  font-weight: 400;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #6F70FA;
+  border-radius: 50%;
+  width: 18px;
+  height: 18px;
+  padding: 8px;
+  
+}
+
+.sub-feature-row {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.sub-feature-row .sub-form-control {
+  flex: 1;
+}
+
+.sub-delete-feature-btn {
+  background: transparent;
+  border: none;
+  padding: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.sub-delete-feature-btn:hover {
+  background: #FEF2F2;
+}
+
+.sub-delete-feature-btn img {
+  width: 20px;
+  height: 20px;
+}
+
+.sub-credit-note {
+  font-size: 12px;
+  color:#8C62FF;;
+  margin-top: 4px;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Modal Buttons */
+.sub-btn-primary,
+.sub-btn-secondary {
+  flex: 1;
+  padding: 14px 24px;
+  border: none;
+  border-radius: 8px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.sub-btn-primary {
+  background: #6F70FA;
+  color: #FFFFFF;
+}
+
+.sub-btn-primary:hover {
+  background: #4F46E5;
+}
+
+.sub-btn-secondary {
+  background: #FFFFFF;
+  color: #6366F1;
+  border: 1px solid #6366F1;
+}
+
+.sub-btn-secondary:hover {
+  background: #F3F4F6;
+}
+
+/* responsive tweaks */
+@media (max-width: 1199px) {
+  .ps-outer {
+    padding: 16px;
+  }
+  .ps-plans-grid {
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  }
+}
+
+@media (max-width: 1200px) {
+  .ps-plans-row {
+    flex-wrap: wrap;
+  }
+  .ps-second-row {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 768px) {
+  .ps-plans-row {
+    flex-direction: column;
+    align-items: center;
+  }
+  .ps-second-row {
+    flex-direction: column;
+    align-items: center;
+  }
+  .ps-plans-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+  .ps-plan-card {
+    width: 100%;
+    max-width: 400px;
+  }
+  .ps-add-plan-wrapper {
+    position: static;
+    width: 100%;
+    justify-content: center;
+    margin-top: 20px;
+  }
+  .ps-credits-grid {
+    grid-template-columns: 1fr;
+  }
+  .ps-controls-row {
+    flex-direction: column;
+    align-items: flex-start !important;
+    gap: 20px;
+  }
+  .sub-form-row {
+    grid-template-columns: 1fr;
+  }
+  .sub-modal-content {
+    width: 95%;
+    max-height: 95vh;
+  }
+}
+
+@media (max-width: 575px) {
+  .ps-card-body {
+    padding: 20px;
+  }
+  .ps-user-type {
+    flex-wrap: wrap;
+  }
+}

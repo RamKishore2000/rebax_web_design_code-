@@ -1,0 +1,33 @@
+/* Source Analytics Chart Styles */
+.analytics-card {
+  border-radius: 16px;
+  border: 1px solid #eee;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  padding: 1.5rem;
+}
+
+.analytics-card h5 {
+  margin-bottom: 0.3rem;
+  font-weight: 600;
+}
+
+.analytics-card p {
+  font-size: 13px;
+  color: #777;
+  margin-bottom: 1rem;
+}
+
+/* Recharts legend + tooltip tweaks */
+.recharts-legend-item-text {
+  font-size: 13px !important;
+}
+
+.recharts-tooltip-label {
+  font-weight: 500 !important;
+}
+
+.recharts-default-tooltip {
+  border-radius: 8px !important;
+  padding: 6px 10px !important;
+}
